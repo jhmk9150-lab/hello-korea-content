@@ -1,13 +1,15 @@
-# Hello, Korea! · 학습 자료
+# KoreHop · Korean learning content
 
-한국어 학습용 문제와 그림, 한글 획 순서, 다국어 해설, 음성 합성용 한국어 원문을 관리합니다.
+KoreHop downloads signed learning materials. Progress and voice synthesis stay on the device.
 
-앱은 검증된 릴리스에서 필요한 파일만 내려받습니다. 학습 기록은 기기에 보관합니다.
+## Lesson sequence
 
-- catalog.json에는 기본 문제와 레벨테스트 문항이 들어 있습니다.
-- daily_*.json은 단어, 듣기, 쓰기, 표현 수업에 사용합니다.
-- hangul.json은 한글 수업과 따라쓰기 경로를 정의합니다.
-- speech.json에는 기기에서 합성할 한국어 원문이 들어 있습니다.
-- art.json은 그림 ID를 각 PNG 파일에 연결합니다.
+- `curriculum.json` starts with 14 consonants in three groups and 10 vowels in two groups. The remaining 11 lessons introduce syllable construction, words, double consonants, compound vowels, final consonants and linking.
+- `goal_units.json` contains 24 objectives with five steps each. Each step has a model, guided practice and an independent check. The app schedules later recall and chooses a starting point using the placement test.
+- `catalog.json` supplies diagnostic and practice questions. The `daily_*.json` banks supply supporting activities. Completing a lesson earns attendance once per day.
+- `hangul.json` maps letters to stroke paths, word examples and illustrations. Its older practice groupings remain available for free practice.
+- `speech.json` contains the Korean source text for on-device synthesis. `art.json` resolves illustration IDs.
 
-기존 문항을 수정할 때는 ID를 유지하고 revision을 올려 주세요. 새 문항은 고유한 ID를 사용합니다. 앱에는 서명된 릴리스를 배포한 후 반영됩니다.
+## Publishing
+
+Preserve stable IDs and increment the revision of changed catalog items. Publish only after the signature, references, options, illustrations and speech mappings pass checks. The reader 2 channel is `releases/download/learner-v2/latest.json`. It points to immutable content by sequence and SHA-256. Older clients continue to use the default release, content-3. Source commits alone do not update apps.

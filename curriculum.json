@@ -1,0 +1,1435 @@
+{
+  "schema": 1,
+  "lessons": [
+    {
+      "id": "H01",
+      "stage": "consonants",
+      "title": {
+        "en": "ㄱ · ㄴ · ㄷ · ㄹ · ㅁ",
+        "ko": "ㄱ · ㄴ · ㄷ · ㄹ · ㅁ",
+        "ja": "ㄱ · ㄴ · ㄷ · ㄹ · ㅁ",
+        "vi": "ㄱ · ㄴ · ㄷ · ㄹ · ㅁ",
+        "mn": "ㄱ · ㄴ · ㄷ · ㄹ · ㅁ"
+      },
+      "tasks": [
+        {
+          "kind": "letters",
+          "letters": [
+            "ㄱ",
+            "ㄴ",
+            "ㄷ",
+            "ㄹ",
+            "ㅁ"
+          ],
+          "review": [],
+          "id": "H01.1"
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "stage": "consonants",
+      "title": {
+        "en": "ㅂ · ㅅ · ㅇ · ㅈ",
+        "ko": "ㅂ · ㅅ · ㅇ · ㅈ",
+        "ja": "ㅂ · ㅅ · ㅇ · ㅈ",
+        "vi": "ㅂ · ㅅ · ㅇ · ㅈ",
+        "mn": "ㅂ · ㅅ · ㅇ · ㅈ"
+      },
+      "tasks": [
+        {
+          "kind": "letters",
+          "letters": [
+            "ㅂ",
+            "ㅅ",
+            "ㅇ",
+            "ㅈ"
+          ],
+          "review": [
+            "ㄴ",
+            "ㅁ"
+          ],
+          "id": "H02.1"
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "stage": "consonants",
+      "title": {
+        "en": "ㅊ · ㅋ · ㅌ · ㅍ · ㅎ",
+        "ko": "ㅊ · ㅋ · ㅌ · ㅍ · ㅎ",
+        "ja": "ㅊ · ㅋ · ㅌ · ㅍ · ㅎ",
+        "vi": "ㅊ · ㅋ · ㅌ · ㅍ · ㅎ",
+        "mn": "ㅊ · ㅋ · ㅌ · ㅍ · ㅎ"
+      },
+      "tasks": [
+        {
+          "kind": "letters",
+          "letters": [
+            "ㅊ",
+            "ㅋ",
+            "ㅌ",
+            "ㅍ",
+            "ㅎ"
+          ],
+          "review": [
+            "ㅈ",
+            "ㄱ",
+            "ㄷ",
+            "ㅂ"
+          ],
+          "id": "H03.1"
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "stage": "vowels",
+      "title": {
+        "en": "ㅏ · ㅑ · ㅓ · ㅕ",
+        "ko": "ㅏ · ㅑ · ㅓ · ㅕ",
+        "ja": "ㅏ · ㅑ · ㅓ · ㅕ",
+        "vi": "ㅏ · ㅑ · ㅓ · ㅕ",
+        "mn": "ㅏ · ㅑ · ㅓ · ㅕ"
+      },
+      "tasks": [
+        {
+          "kind": "letters",
+          "letters": [
+            "ㅏ",
+            "ㅑ",
+            "ㅓ",
+            "ㅕ"
+          ],
+          "review": [],
+          "id": "H04.1"
+        }
+      ]
+    },
+    {
+      "id": "H05",
+      "stage": "vowels",
+      "title": {
+        "en": "ㅗ · ㅛ · ㅜ · ㅠ · ㅡ · ㅣ",
+        "ko": "ㅗ · ㅛ · ㅜ · ㅠ · ㅡ · ㅣ",
+        "ja": "ㅗ · ㅛ · ㅜ · ㅠ · ㅡ · ㅣ",
+        "vi": "ㅗ · ㅛ · ㅜ · ㅠ · ㅡ · ㅣ",
+        "mn": "ㅗ · ㅛ · ㅜ · ㅠ · ㅡ · ㅣ"
+      },
+      "tasks": [
+        {
+          "kind": "letters",
+          "letters": [
+            "ㅗ",
+            "ㅛ",
+            "ㅜ",
+            "ㅠ",
+            "ㅡ",
+            "ㅣ"
+          ],
+          "review": [
+            "ㅏ",
+            "ㅓ"
+          ],
+          "id": "H05.1"
+        }
+      ]
+    },
+    {
+      "id": "H06",
+      "stage": "blocks",
+      "title": {
+        "en": "Put ㅏ on the right",
+        "ko": "오른쪽에 ㅏ 붙이기",
+        "ja": "右にㅏを置く",
+        "vi": "Ghép ㅏ bên phải",
+        "mn": "Баруун талд ㅏ нэмэх"
+      },
+      "tasks": [
+        {
+          "kind": "lab",
+          "steps": [
+            {
+              "mode": "demo",
+              "target": "가",
+              "choices": [
+                "ㄱ",
+                "ㅏ"
+              ],
+              "audio": "lab_ac00",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "나",
+              "choices": [
+                "ㄴ",
+                "ㅏ"
+              ],
+              "audio": "lab_b098",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "가",
+              "choices": [
+                "ㄴ",
+                "ㅏ",
+                "ㄱ",
+                "ㅓ"
+              ],
+              "audio": "lab_ac00",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "나",
+              "choices": [
+                "ㅏ",
+                "ㄱ",
+                "ㅓ",
+                "ㄴ"
+              ],
+              "audio": "lab_b098",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "다",
+              "choices": [
+                "ㅓ",
+                "ㄷ",
+                "ㅏ",
+                "ㄴ"
+              ],
+              "audio": "lab_b2e4",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "나",
+              "choices": [
+                "ㄱ",
+                "ㄴ",
+                "ㅏ",
+                "ㅓ"
+              ],
+              "audio": "lab_b098",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "가",
+              "choices": [
+                "ㄴ",
+                "ㅏ",
+                "ㄱ",
+                "ㅓ"
+              ],
+              "audio": "lab_ac00",
+              "picture": ""
+            }
+          ],
+          "id": "H06.1"
+        }
+      ]
+    },
+    {
+      "id": "H07",
+      "stage": "blocks",
+      "title": {
+        "en": "Place the vowel below",
+        "ko": "아래에 모음 붙이기",
+        "ja": "下に母音を置く",
+        "vi": "Ghép nguyên âm bên dưới",
+        "mn": "Эгшгийг доор тавих"
+      },
+      "tasks": [
+        {
+          "kind": "lab",
+          "steps": [
+            {
+              "mode": "demo",
+              "target": "고",
+              "choices": [
+                "ㄱ",
+                "ㅗ"
+              ],
+              "audio": "lab_ace0",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "누",
+              "choices": [
+                "ㄴ",
+                "ㅜ"
+              ],
+              "audio": "lab_b204",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "고",
+              "choices": [
+                "ㄱ",
+                "ㅜ",
+                "ㄴ",
+                "ㅗ"
+              ],
+              "audio": "lab_ace0",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "누",
+              "choices": [
+                "ㅜ",
+                "ㄴ",
+                "ㅗ",
+                "ㄱ"
+              ],
+              "audio": "lab_b204",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "무",
+              "choices": [
+                "ㅗ",
+                "ㅜ",
+                "ㅁ",
+                "ㄴ"
+              ],
+              "audio": "lab_bb34",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "고",
+              "choices": [
+                "ㄱ",
+                "ㄴ",
+                "ㅗ",
+                "ㅜ"
+              ],
+              "audio": "lab_ace0",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "무",
+              "choices": [
+                "ㅜ",
+                "ㄴ",
+                "ㅗ",
+                "ㅁ"
+              ],
+              "audio": "lab_bb34",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "누",
+              "choices": [
+                "ㄴ",
+                "ㅜ",
+                "ㅗ",
+                "ㅁ"
+              ],
+              "audio": "lab_b204",
+              "picture": ""
+            }
+          ],
+          "id": "H07.1"
+        }
+      ]
+    },
+    {
+      "id": "H08",
+      "stage": "blocks",
+      "title": {
+        "en": "Right or below?",
+        "ko": "오른쪽일까, 아래일까?",
+        "ja": "右かな、下かな？",
+        "vi": "Bên phải hay bên dưới?",
+        "mn": "Баруун талд уу, доор уу?"
+      },
+      "tasks": [
+        {
+          "kind": "lab",
+          "steps": [
+            {
+              "mode": "demo",
+              "target": "너",
+              "choices": [
+                "ㄴ",
+                "ㅓ"
+              ],
+              "audio": "lab_b108",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "모",
+              "choices": [
+                "ㅁ",
+                "ㅗ"
+              ],
+              "audio": "lab_baa8",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "머",
+              "choices": [
+                "ㅁ",
+                "ㅓ",
+                "ㅗ",
+                "ㄴ"
+              ],
+              "audio": "lab_ba38",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "소",
+              "choices": [
+                "ㅅ",
+                "ㅏ",
+                "ㅗ",
+                "ㄴ"
+              ],
+              "audio": "lab_c18c",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "나",
+              "choices": [
+                "ㄴ",
+                "ㅜ",
+                "ㄱ",
+                "ㅏ"
+              ],
+              "audio": "lab_b098",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "무",
+              "choices": [
+                "ㄴ",
+                "ㅁ",
+                "ㅏ",
+                "ㅜ"
+              ],
+              "audio": "lab_bb34",
+              "picture": ""
+            },
+            {
+              "mode": "word",
+              "target": "나무",
+              "choices": [
+                "무",
+                "너",
+                "나"
+              ],
+              "audio": "lab_b098_bb34",
+              "picture": "tree"
+            },
+            {
+              "mode": "dictate",
+              "target": "나무",
+              "choices": [
+                "가",
+                "무",
+                "나"
+              ],
+              "audio": "lab_b098_bb34",
+              "picture": "tree"
+            }
+          ],
+          "id": "H08.1"
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "stage": "words",
+      "title": {
+        "en": "Read two blocks",
+        "ko": "두 글자 읽기",
+        "ja": "二文字を読む",
+        "vi": "Đọc hai âm tiết",
+        "mn": "Хоёр үе унших"
+      },
+      "tasks": [
+        {
+          "kind": "lab",
+          "steps": [
+            {
+              "mode": "guide",
+              "target": "바",
+              "choices": [
+                "ㅂ",
+                "ㅁ",
+                "ㅏ",
+                "ㅓ"
+              ],
+              "audio": "lab_bc14",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "다",
+              "choices": [
+                "ㅏ",
+                "ㄷ",
+                "ㄱ",
+                "ㅓ"
+              ],
+              "audio": "lab_b2e4",
+              "picture": ""
+            },
+            {
+              "mode": "word",
+              "target": "바다",
+              "choices": [
+                "다",
+                "바",
+                "나"
+              ],
+              "audio": "lab_bc14_b2e4",
+              "picture": "sea"
+            },
+            {
+              "mode": "guide",
+              "target": "모",
+              "choices": [
+                "ㅗ",
+                "ㅜ",
+                "ㅁ",
+                "ㅂ"
+              ],
+              "audio": "lab_baa8",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "자",
+              "choices": [
+                "ㅈ",
+                "ㅏ",
+                "ㅓ",
+                "ㄴ"
+              ],
+              "audio": "lab_c790",
+              "picture": ""
+            },
+            {
+              "mode": "word",
+              "target": "모자",
+              "choices": [
+                "자",
+                "모",
+                "무"
+              ],
+              "audio": "lab_baa8_c790",
+              "picture": "hat"
+            },
+            {
+              "mode": "dictate",
+              "target": "바다",
+              "choices": [
+                "바",
+                "자",
+                "다"
+              ],
+              "audio": "lab_bc14_b2e4",
+              "picture": "sea"
+            },
+            {
+              "mode": "dictate",
+              "target": "모자",
+              "choices": [
+                "자",
+                "나",
+                "모"
+              ],
+              "audio": "lab_baa8_c790",
+              "picture": "hat"
+            }
+          ],
+          "id": "H09.1"
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "stage": "words",
+      "title": {
+        "en": "When ㅇ starts a syllable",
+        "ko": "첫소리가 없는 ㅇ",
+        "ja": "最初のㅇは無音",
+        "vi": "ㅇ ở đầu âm tiết",
+        "mn": "Үеийн эхэнд дуугүй ㅇ"
+      },
+      "tasks": [
+        {
+          "kind": "lab",
+          "steps": [
+            {
+              "mode": "demo",
+              "target": "아",
+              "choices": [
+                "ㅇ",
+                "ㅏ"
+              ],
+              "audio": "lab_c544",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "오",
+              "choices": [
+                "ㅇ",
+                "ㅗ"
+              ],
+              "audio": "lab_c624",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "우",
+              "choices": [
+                "ㅇ",
+                "ㅜ",
+                "ㅗ",
+                "ㄱ"
+              ],
+              "audio": "lab_c6b0",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "유",
+              "choices": [
+                "ㅠ",
+                "ㅜ",
+                "ㄴ",
+                "ㅇ"
+              ],
+              "audio": "lab_c720",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "아",
+              "choices": [
+                "ㅏ",
+                "ㄱ",
+                "ㅓ",
+                "ㅇ"
+              ],
+              "audio": "lab_c544",
+              "picture": ""
+            },
+            {
+              "mode": "word",
+              "target": "우유",
+              "choices": [
+                "유",
+                "오",
+                "우"
+              ],
+              "audio": "lab_c6b0_c720",
+              "picture": "milk"
+            },
+            {
+              "mode": "word",
+              "target": "오리",
+              "choices": [
+                "리",
+                "오",
+                "아"
+              ],
+              "audio": "lab_c624_b9ac",
+              "picture": "duck"
+            },
+            {
+              "mode": "dictate",
+              "target": "우유",
+              "choices": [
+                "아",
+                "유",
+                "우"
+              ],
+              "audio": "lab_c6b0_c720",
+              "picture": "milk"
+            }
+          ],
+          "id": "H10.1"
+        }
+      ]
+    },
+    {
+      "id": "H11",
+      "stage": "words",
+      "title": {
+        "en": "Double consonants",
+        "ko": "쌍자음",
+        "ja": "濃音",
+        "vi": "Phụ âm đôi",
+        "mn": "Давхар гийгүүлэгч"
+      },
+      "tasks": [
+        {
+          "kind": "lab",
+          "steps": [
+            {
+              "mode": "demo",
+              "target": "까",
+              "choices": [
+                "ㄲ",
+                "ㅏ"
+              ],
+              "audio": "lab_ae4c",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "따",
+              "choices": [
+                "ㄸ",
+                "ㅏ"
+              ],
+              "audio": "lab_b530",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "빠",
+              "choices": [
+                "ㅃ",
+                "ㅏ"
+              ],
+              "audio": "lab_be60",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "싸",
+              "choices": [
+                "ㅆ",
+                "ㅏ"
+              ],
+              "audio": "lab_c2f8",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "짜",
+              "choices": [
+                "ㅉ",
+                "ㅏ"
+              ],
+              "audio": "lab_c9dc",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "끼",
+              "choices": [
+                "ㄱ",
+                "ㄲ",
+                "ㅣ",
+                "ㅏ"
+              ],
+              "audio": "lab_b07c",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "토",
+              "choices": [
+                "ㅌ",
+                "ㄷ",
+                "ㅗ",
+                "ㅜ"
+              ],
+              "audio": "lab_d1a0",
+              "picture": ""
+            },
+            {
+              "mode": "word",
+              "target": "토끼",
+              "choices": [
+                "키",
+                "끼",
+                "토"
+              ],
+              "audio": "lab_d1a0_b07c",
+              "picture": "rabbit"
+            },
+            {
+              "mode": "hear",
+              "target": "따",
+              "choices": [
+                "ㄷ",
+                "ㄸ",
+                "ㅏ",
+                "ㅓ"
+              ],
+              "audio": "lab_b530",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "짜",
+              "choices": [
+                "ㅏ",
+                "ㅈ",
+                "ㅉ",
+                "ㅓ"
+              ],
+              "audio": "lab_c9dc",
+              "picture": ""
+            },
+            {
+              "mode": "dictate",
+              "target": "토끼",
+              "choices": [
+                "토",
+                "기",
+                "끼"
+              ],
+              "audio": "lab_d1a0_b07c",
+              "picture": "rabbit"
+            }
+          ],
+          "id": "H11.1"
+        }
+      ]
+    },
+    {
+      "id": "H12",
+      "stage": "words",
+      "title": {
+        "en": "New vowels",
+        "ko": "새 모음 구별하기",
+        "ja": "新しい母音",
+        "vi": "Nguyên âm mới",
+        "mn": "Шинэ эгшиг"
+      },
+      "tasks": [
+        {
+          "kind": "lab",
+          "steps": [
+            {
+              "mode": "demo",
+              "target": "개",
+              "choices": [
+                "ㄱ",
+                "ㅐ"
+              ],
+              "audio": "lab_ac1c",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "게",
+              "choices": [
+                "ㄱ",
+                "ㅔ"
+              ],
+              "audio": "lab_ac8c",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "얘",
+              "choices": [
+                "ㅇ",
+                "ㅒ"
+              ],
+              "audio": "lab_c598",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "예",
+              "choices": [
+                "ㅇ",
+                "ㅖ"
+              ],
+              "audio": "lab_c608",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "새",
+              "choices": [
+                "ㅐ",
+                "ㅔ",
+                "ㅅ",
+                "ㅇ"
+              ],
+              "audio": "lab_c0c8",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "네",
+              "choices": [
+                "ㄴ",
+                "ㅔ",
+                "ㅐ",
+                "ㅁ"
+              ],
+              "audio": "lab_b124",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "얘",
+              "choices": [
+                "ㅒ",
+                "ㅇ",
+                "ㅖ",
+                "ㅑ"
+              ],
+              "audio": "lab_c598",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "예",
+              "choices": [
+                "ㅖ",
+                "ㅔ",
+                "ㅇ",
+                "ㅒ"
+              ],
+              "audio": "lab_c608",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "개",
+              "choices": [
+                "ㄱ",
+                "ㄴ",
+                "ㅐ",
+                "ㅗ"
+              ],
+              "audio": "lab_ac1c",
+              "picture": ""
+            }
+          ],
+          "id": "H12.1"
+        }
+      ]
+    },
+    {
+      "id": "H13",
+      "stage": "words",
+      "title": {
+        "en": "Two vowels together",
+        "ko": "모음 둘이 만나요",
+        "ja": "母音を合わせる",
+        "vi": "Ghép hai nguyên âm",
+        "mn": "Эгшгүүдийг хослуулах"
+      },
+      "tasks": [
+        {
+          "kind": "lab",
+          "steps": [
+            {
+              "mode": "demo",
+              "target": "과",
+              "choices": [
+                "ㄱ",
+                "ㅘ"
+              ],
+              "audio": "lab_acfc",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "왜",
+              "choices": [
+                "ㅇ",
+                "ㅙ"
+              ],
+              "audio": "lab_c65c",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "외",
+              "choices": [
+                "ㅇ",
+                "ㅚ"
+              ],
+              "audio": "lab_c678",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "워",
+              "choices": [
+                "ㅇ",
+                "ㅝ"
+              ],
+              "audio": "lab_c6cc",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "웨",
+              "choices": [
+                "ㅇ",
+                "ㅞ"
+              ],
+              "audio": "lab_c6e8",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "위",
+              "choices": [
+                "ㅇ",
+                "ㅟ"
+              ],
+              "audio": "lab_c704",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "의",
+              "choices": [
+                "ㅇ",
+                "ㅢ"
+              ],
+              "audio": "lab_c758",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "과",
+              "choices": [
+                "ㅘ",
+                "ㅗ",
+                "ㄱ",
+                "ㅅ"
+              ],
+              "audio": "lab_acfc",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "위",
+              "choices": [
+                "ㅟ",
+                "ㅜ",
+                "ㅇ",
+                "ㄴ"
+              ],
+              "audio": "lab_c704",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "의",
+              "choices": [
+                "ㅢ",
+                "ㅡ",
+                "ㅇ",
+                "ㄱ"
+              ],
+              "audio": "lab_c758",
+              "picture": ""
+            },
+            {
+              "mode": "word",
+              "target": "사과",
+              "choices": [
+                "가",
+                "과",
+                "사"
+              ],
+              "audio": "lab_c0ac_acfc",
+              "picture": "apple"
+            },
+            {
+              "mode": "dictate",
+              "target": "사과",
+              "choices": [
+                "사",
+                "고",
+                "과"
+              ],
+              "audio": "lab_c0ac_acfc",
+              "picture": "apple"
+            }
+          ],
+          "id": "H13.1"
+        }
+      ]
+    },
+    {
+      "id": "H14",
+      "stage": "batchim",
+      "title": {
+        "en": "A final sound below",
+        "ko": "맨 아래 받침 놓기",
+        "ja": "下にパッチムを置く",
+        "vi": "Thêm phụ âm cuối",
+        "mn": "Төгсгөлийн гийгүүлэгч"
+      },
+      "tasks": [
+        {
+          "kind": "lab",
+          "steps": [
+            {
+              "mode": "demo",
+              "target": "산",
+              "choices": [
+                "ㅅ",
+                "ㅏ",
+                "ㄴ"
+              ],
+              "audio": "lab_c0b0",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "집",
+              "choices": [
+                "ㅈ",
+                "ㅣ",
+                "ㅂ"
+              ],
+              "audio": "lab_c9d1",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "산",
+              "choices": [
+                "ㄴ",
+                "ㅅ",
+                "ㅏ",
+                "ㅁ"
+              ],
+              "audio": "lab_c0b0",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "집",
+              "choices": [
+                "ㅂ",
+                "ㅈ",
+                "ㅣ",
+                "ㅁ"
+              ],
+              "audio": "lab_c9d1",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "방",
+              "choices": [
+                "ㅏ",
+                "ㅂ",
+                "ㄴ",
+                "ㅇ"
+              ],
+              "audio": "lab_bc29",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "산",
+              "choices": [
+                "ㅁ",
+                "ㅅ",
+                "ㄴ",
+                "ㅏ"
+              ],
+              "audio": "lab_c0b0",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "집",
+              "choices": [
+                "ㅈ",
+                "ㅁ",
+                "ㅂ",
+                "ㅣ"
+              ],
+              "audio": "lab_c9d1",
+              "picture": ""
+            },
+            {
+              "mode": "word",
+              "target": "가방",
+              "choices": [
+                "방",
+                "나",
+                "가"
+              ],
+              "audio": "lab_ac00_bc29",
+              "picture": "bag"
+            },
+            {
+              "mode": "dictate",
+              "target": "가방",
+              "choices": [
+                "가",
+                "바",
+                "방"
+              ],
+              "audio": "lab_ac00_bc29",
+              "picture": "bag"
+            }
+          ],
+          "id": "H14.1"
+        }
+      ]
+    },
+    {
+      "id": "H15",
+      "stage": "batchim",
+      "title": {
+        "en": "Read words with final sounds",
+        "ko": "받침 있는 낱말 읽기",
+        "ja": "パッチムのある単語",
+        "vi": "Đọc từ có phụ âm cuối",
+        "mn": "Битүү үе бүхий үгс"
+      },
+      "tasks": [
+        {
+          "kind": "lab",
+          "steps": [
+            {
+              "mode": "demo",
+              "target": "문",
+              "choices": [
+                "ㅁ",
+                "ㅜ",
+                "ㄴ"
+              ],
+              "audio": "lab_bb38",
+              "picture": ""
+            },
+            {
+              "mode": "demo",
+              "target": "물",
+              "choices": [
+                "ㅁ",
+                "ㅜ",
+                "ㄹ"
+              ],
+              "audio": "lab_bb3c",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "국",
+              "choices": [
+                "ㄱ",
+                "ㅜ",
+                "ㄴ",
+                "ㄱ"
+              ],
+              "audio": "lab_ad6d",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "불",
+              "choices": [
+                "ㅂ",
+                "ㄹ",
+                "ㄴ",
+                "ㅜ"
+              ],
+              "audio": "lab_bd88",
+              "picture": ""
+            },
+            {
+              "mode": "hear",
+              "target": "물",
+              "choices": [
+                "ㅁ",
+                "ㅜ",
+                "ㄹ",
+                "ㄴ"
+              ],
+              "audio": "lab_bb3c",
+              "picture": ""
+            },
+            {
+              "mode": "word",
+              "target": "이불",
+              "choices": [
+                "불",
+                "우",
+                "이"
+              ],
+              "audio": "lab_c774_bd88",
+              "picture": "blanket"
+            },
+            {
+              "mode": "word",
+              "target": "우산",
+              "choices": [
+                "산",
+                "오",
+                "우"
+              ],
+              "audio": "lab_c6b0_c0b0",
+              "picture": "umbrella"
+            },
+            {
+              "mode": "dictate",
+              "target": "우산",
+              "choices": [
+                "사",
+                "우",
+                "산"
+              ],
+              "audio": "lab_c6b0_c0b0",
+              "picture": "umbrella"
+            },
+            {
+              "mode": "dictate",
+              "target": "이불",
+              "choices": [
+                "불",
+                "이",
+                "부"
+              ],
+              "audio": "lab_c774_bd88",
+              "picture": "blanket"
+            }
+          ],
+          "id": "H15.1"
+        }
+      ]
+    },
+    {
+      "id": "H16",
+      "stage": "batchim",
+      "title": {
+        "en": "Link sounds across blocks",
+        "ko": "받침을 이어 읽기",
+        "ja": "連音で読む",
+        "vi": "Đọc nối âm",
+        "mn": "Авиаг холбож унших"
+      },
+      "tasks": [
+        {
+          "kind": "lab",
+          "steps": [
+            {
+              "mode": "demo",
+              "target": "밥",
+              "choices": [
+                "ㅂ",
+                "ㅏ",
+                "ㅂ"
+              ],
+              "audio": "lab_bc25",
+              "picture": ""
+            },
+            {
+              "mode": "guide",
+              "target": "밥",
+              "choices": [
+                "ㅂ",
+                "ㅏ",
+                "ㅂ",
+                "ㅁ"
+              ],
+              "audio": "lab_bc25",
+              "picture": ""
+            },
+            {
+              "mode": "word",
+              "target": "밥이",
+              "choices": [
+                "이",
+                "밥",
+                "비"
+              ],
+              "audio": "lab_bc25_c774",
+              "picture": ""
+            },
+            {
+              "mode": "word",
+              "target": "집에",
+              "choices": [
+                "에",
+                "지",
+                "집"
+              ],
+              "audio": "lab_c9d1_c5d0",
+              "picture": ""
+            },
+            {
+              "mode": "word",
+              "target": "문을",
+              "choices": [
+                "문",
+                "무",
+                "을"
+              ],
+              "audio": "lab_bb38_c744",
+              "picture": ""
+            },
+            {
+              "mode": "dictate",
+              "target": "밥이",
+              "choices": [
+                "이",
+                "밥",
+                "바"
+              ],
+              "audio": "lab_bc25_c774",
+              "picture": ""
+            },
+            {
+              "mode": "dictate",
+              "target": "집에",
+              "choices": [
+                "에",
+                "배",
+                "집"
+              ],
+              "audio": "lab_c9d1_c5d0",
+              "picture": ""
+            },
+            {
+              "mode": "dictate",
+              "target": "문을",
+              "choices": [
+                "문",
+                "으",
+                "을"
+              ],
+              "audio": "lab_bb38_c744",
+              "picture": ""
+            }
+          ],
+          "id": "H16.1"
+        }
+      ]
+    }
+  ]
+}

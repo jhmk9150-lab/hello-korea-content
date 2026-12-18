@@ -1,0 +1,2740 @@
+{
+  "schema": 1,
+  "symbols": {
+    "{greeting}": {
+      "ko": "첫 만남",
+      "en": "First meeting",
+      "ja": "初対面",
+      "mn": "Анхны уулзалт",
+      "vi": "Lần đầu gặp"
+    },
+    "{me}": {
+      "ko": "나",
+      "en": "Me",
+      "ja": "私",
+      "mn": "Би",
+      "vi": "Tôi"
+    },
+    "{book}": {
+      "ko": "책",
+      "en": "book",
+      "ja": "本",
+      "mn": "ном",
+      "vi": "sách"
+    },
+    "{bag}": {
+      "ko": "가방",
+      "en": "bag",
+      "ja": "かばん",
+      "mn": "цүнх",
+      "vi": "túi"
+    },
+    "{umbrella}": {
+      "ko": "우산",
+      "en": "umbrella",
+      "ja": "傘",
+      "mn": "шүхэр",
+      "vi": "ô"
+    },
+    "{coffee}": {
+      "ko": "커피",
+      "en": "coffee",
+      "ja": "コーヒー",
+      "mn": "кофе",
+      "vi": "cà phê"
+    },
+    "{bread2}": {
+      "ko": "빵 2",
+      "en": "bread × 2",
+      "ja": "パン 2個",
+      "mn": "талх 2",
+      "vi": "2 bánh mì"
+    },
+    "{bread}": {
+      "ko": "빵 1",
+      "en": "bread × 1",
+      "ja": "パン 1個",
+      "mn": "талх 1",
+      "vi": "1 bánh mì"
+    },
+    "{apple3}": {
+      "ko": "사과 3",
+      "en": "apple × 3",
+      "ja": "りんご 3個",
+      "mn": "алим 3",
+      "vi": "3 quả táo"
+    },
+    "{apple2}": {
+      "ko": "사과 2",
+      "en": "apple × 2",
+      "ja": "りんご 2個",
+      "mn": "алим 2",
+      "vi": "2 quả táo"
+    },
+    "{apple}": {
+      "ko": "사과 1",
+      "en": "apple × 1",
+      "ja": "りんご 1個",
+      "mn": "алим 1",
+      "vi": "1 quả táo"
+    },
+    "{bottle2}": {
+      "ko": "물 2병",
+      "en": "water × 2 bottles",
+      "ja": "水 2本",
+      "mn": "ус 2 шил",
+      "vi": "2 chai nước"
+    },
+    "{bottle}": {
+      "ko": "물 1병",
+      "en": "water × 1 bottle",
+      "ja": "水 1本",
+      "mn": "ус 1 шил",
+      "vi": "1 chai nước"
+    },
+    "{yes}": {
+      "ko": "O",
+      "en": "O",
+      "ja": "O",
+      "mn": "O",
+      "vi": "O"
+    },
+    "{no}": {
+      "ko": "X",
+      "en": "X",
+      "ja": "X",
+      "mn": "X",
+      "vi": "X"
+    }
+  },
+  "units": [
+    {
+      "id": "U10",
+      "requires": [],
+      "title": {
+        "ko": "인사하고 소개하기",
+        "en": "Greeting and introducing yourself",
+        "ja": "あいさつと自己紹介",
+        "mn": "Мэндчилж өөрийгөө танилцуулах",
+        "vi": "Chào hỏi và giới thiệu"
+      },
+      "steps": [
+        {
+          "id": "U10.1",
+          "model": "{greeting} → 안녕하세요.",
+          "guided": "{greeting} → ___",
+          "target": "안녕하세요.",
+          "contrast": "안녕히 가세요.",
+          "cue": "{greeting} → ___ 만나서 반가워요.",
+          "answer": "안녕하세요.",
+          "wrong": [
+            "안녕히 가세요.",
+            "잘 자요."
+          ],
+          "refs": [
+            "daily-listen-word-hear-hello",
+            "daily-listen-line-hear-nice"
+          ],
+          "focus": {
+            "ko": "처음 만났을 때",
+            "en": "Meeting someone · hello",
+            "ja": "初対面のあいさつ",
+            "mn": "Анх уулзахдаа мэндлэх",
+            "vi": "Chào khi mới gặp"
+          }
+        },
+        {
+          "id": "U10.2",
+          "model": "저는 유나예요. 저는 민준이에요.",
+          "guided": "저는 유나___. 저는 민준이에요.",
+          "target": "예요",
+          "contrast": "이에요",
+          "cue": "저는 수아___.",
+          "answer": "예요",
+          "wrong": [
+            "이에요",
+            "이예요"
+          ],
+          "refs": [
+            "daily-listen-line-hear-hello"
+          ],
+          "focus": {
+            "ko": "받침 없음 + 예요 · 받침 있음 + 이에요",
+            "en": "Vowel + 예요 · final consonant + 이에요",
+            "ja": "母音の後は 예요 · パッチムの後は 이에요",
+            "mn": "Эгшгийн дараа 예요 · гийгүүлэгчийн дараа 이에요",
+            "vi": "Sau nguyên âm + 예요 · có phụ âm cuối + 이에요"
+          }
+        },
+        {
+          "id": "U10.3",
+          "model": "이름이 뭐예요? → 유나예요.",
+          "guided": "이름이 뭐예요? → ___",
+          "target": "유나예요.",
+          "contrast": "세 시예요.",
+          "cue": "___ → 저는 지민이에요.",
+          "answer": "이름이 뭐예요?",
+          "wrong": [
+            "몇 시예요?",
+            "어디예요?"
+          ],
+          "refs": [],
+          "focus": {
+            "ko": "이름 묻기",
+            "en": "What’s your name?",
+            "ja": "お名前は？",
+            "mn": "Таны нэр хэн бэ?",
+            "vi": "Bạn tên gì?"
+          }
+        },
+        {
+          "id": "U10.4",
+          "model": "민수 씨예요? → 아니요, 준호예요.",
+          "guided": "민수 씨예요? → ___, 준호예요.",
+          "target": "아니요",
+          "contrast": "네",
+          "cue": "{me} 수아 · 유나 씨예요?",
+          "answer": "아니요, 수아예요.",
+          "wrong": [
+            "네, 유나예요.",
+            "아니요, 민준이에요."
+          ],
+          "refs": [],
+          "focus": {
+            "ko": "다른 이름이면 아니요",
+            "en": "Wrong name? Say 아니요 (no).",
+            "ja": "名前が違うなら 아니요（いいえ）",
+            "mn": "Нэр зөрвөл 아니요 (үгүй)",
+            "vi": "Sai tên thì nói 아니요 (không)"
+          }
+        },
+        {
+          "id": "U10.5",
+          "model": "{me} 유나 → 안녕하세요. 저는 유나예요.",
+          "guided": "{me} 유나 → 안녕하세요. 저는 ___",
+          "target": "유나예요.",
+          "contrast": "민준이에요.",
+          "cue": "{me} 민준 · 안녕하세요. 저는 유나예요. 이름이 뭐예요?",
+          "answer": "안녕하세요. 저는 민준이에요.",
+          "wrong": [
+            "안녕하세요. 저는 유나예요.",
+            "안녕히 가세요. 민준이에요."
+          ],
+          "refs": [
+            "daily-write-greet"
+          ],
+          "focus": {
+            "ko": "내 이름으로 인사하기",
+            "en": "Greet them and give your name.",
+            "ja": "あいさつして自分の名前を言う",
+            "mn": "Мэндлээд нэрээ хэлээрэй.",
+            "vi": "Chào và nói tên của bạn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "U11",
+      "requires": [
+        "U10",
+        "U04"
+      ],
+      "title": {
+        "ko": "눈앞의 사물과 소유",
+        "en": "Objects and ownership",
+        "ja": "物と持ち主",
+        "mn": "Эд зүйл ба эзэмшил",
+        "vi": "Đồ vật và chủ sở hữu"
+      },
+      "steps": [
+        {
+          "id": "U11.1",
+          "model": "{book} 이게 뭐예요? → 책이에요.",
+          "guided": "{book} 이게 뭐예요? → ___",
+          "target": "책이에요.",
+          "contrast": "가방이에요.",
+          "cue": "이게 뭐예요?",
+          "answer": "가방이에요.",
+          "wrong": [
+            "책이에요.",
+            "우산이에요."
+          ],
+          "refs": [
+            "daily-words-word-read-bag"
+          ],
+          "picture": "bag",
+          "focus": {
+            "ko": "이게 뭐예요?",
+            "en": "What’s this?",
+            "ja": "これは何ですか。",
+            "mn": "Энэ юу вэ?",
+            "vi": "Đây là gì?"
+          }
+        },
+        {
+          "id": "U11.2",
+          "model": "나 {book} … 너 {bag} … {umbrella} → {book} 이거 · {bag} 그거 · {umbrella} 저거",
+          "guided": "나 {book} … 너 {bag} … {umbrella} → {book} ___ · {bag} 그거 · {umbrella} 저거",
+          "target": "이거",
+          "contrast": "저거",
+          "cue": "나 {umbrella} … 너 {book} … {bag} → {bag}",
+          "answer": "저거",
+          "wrong": [
+            "이거",
+            "그거"
+          ],
+          "refs": [],
+          "focus": {
+            "ko": "이거 내 옆 · 그거 상대 옆 · 저거 멀리",
+            "en": "이거 by me · 그거 by you · 저거 far away",
+            "ja": "이거 私のそば · 그거 相手のそば · 저거 遠く",
+            "mn": "이거 миний дэргэд · 그거 чиний дэргэд · 저거 хол",
+            "vi": "이거 gần tôi · 그거 gần bạn · 저거 ở xa"
+          }
+        },
+        {
+          "id": "U11.3",
+          "model": "나 → 제 펜이에요. 유나 → 유나 씨 거예요.",
+          "guided": "나 → ___ 펜이에요. 유나 → 유나 씨 거예요.",
+          "target": "제",
+          "contrast": "유나 씨",
+          "cue": "{me} · {umbrella} 우산 → 누구 거예요?",
+          "answer": "제 우산이에요.",
+          "wrong": [
+            "유나 씨 거예요.",
+            "민수 씨 거예요."
+          ],
+          "refs": [
+            "daily-express-v3-cap"
+          ],
+          "focus": {
+            "ko": "제 = 나의",
+            "en": "제 = my",
+            "ja": "제 = 私の",
+            "mn": "제 = миний",
+            "vi": "제 = của tôi"
+          }
+        },
+        {
+          "id": "U11.4",
+          "model": "저는 유나예요. 가방은 제 거예요.",
+          "guided": "저___ 유나예요. 가방은 제 거예요.",
+          "target": "는",
+          "contrast": "은",
+          "cue": "이 책___ 제 거예요.",
+          "answer": "은",
+          "wrong": [
+            "는",
+            "를"
+          ],
+          "refs": [
+            "daily-write-orth-writing2-topic-eun"
+          ],
+          "focus": {
+            "ko": "받침이 있으면 은, 없으면 는",
+            "en": "Topic · final consonant + 은, vowel + 는",
+            "ja": "パッチムあり 은 · なし 는",
+            "mn": "Гийгүүлэгчийн дараа 은 · эгшгийн дараа 는",
+            "vi": "Có phụ âm cuối + 은 · không có + 는"
+          }
+        },
+        {
+          "id": "U11.5",
+          "model": "나 → 이 책은 제 거예요.",
+          "guided": "나 → 이 책은 ___",
+          "target": "제 거예요.",
+          "contrast": "유나 씨 거예요.",
+          "cue": "{me} · {bag} → 그 가방은 누구 거예요?",
+          "answer": "제 거예요.",
+          "wrong": [
+            "이름이 뭐예요?",
+            "유나 씨 거예요."
+          ],
+          "refs": [
+            "daily-write-v3-pen"
+          ],
+          "focus": {
+            "ko": "내 물건이라고 답하기",
+            "en": "Say it belongs to you.",
+            "ja": "自分の物だと答える",
+            "mn": "Өөрийнх гэдгийг хэлэх",
+            "vi": "Nói đồ đó là của mình"
+          }
+        }
+      ]
+    },
+    {
+      "id": "U12",
+      "requires": [
+        "U11"
+      ],
+      "title": {
+        "ko": "있는 것과 없는 것",
+        "en": "What’s there and what’s missing",
+        "ja": "ある物とない物",
+        "mn": "Байгаа ба байхгүй зүйл",
+        "vi": "Có và không có"
+      },
+      "steps": [
+        {
+          "id": "U12.1",
+          "model": "{bag} {yes} 가방이 있어요. {bag} {no} 가방이 없어요.",
+          "guided": "{bag} {yes} 가방이 ___. {bag} {no} 가방이 없어요.",
+          "target": "있어요",
+          "contrast": "없어요",
+          "cue": "{book} {no} 책이 ___.",
+          "answer": "없어요",
+          "wrong": [
+            "있어요",
+            "책이에요"
+          ],
+          "refs": [
+            "daily-listen-line-hear-bag"
+          ],
+          "focus": {
+            "ko": "있어요 · 없어요",
+            "en": "있어요 present · 없어요 absent",
+            "ja": "있어요 ある · 없어요 ない",
+            "mn": "있어요 байна · 없어요 байхгүй",
+            "vi": "있어요 có · 없어요 không có"
+          }
+        },
+        {
+          "id": "U12.2",
+          "model": "책이 있어요. 의자가 있어요.",
+          "guided": "책___ 있어요. 의자가 있어요.",
+          "target": "이",
+          "contrast": "가",
+          "cue": "우유___ 있어요.",
+          "answer": "가",
+          "wrong": [
+            "이",
+            "를"
+          ],
+          "refs": [
+            "daily-write-orth-v3-subject-1"
+          ],
+          "focus": {
+            "ko": "받침이 있으면 이, 없으면 가",
+            "en": "Subject · final consonant + 이, vowel + 가",
+            "ja": "パッチムあり 이 · なし 가",
+            "mn": "Гийгүүлэгчийн дараа 이 · эгшгийн дараа 가",
+            "vi": "Có phụ âm cuối + 이 · không có + 가"
+          }
+        },
+        {
+          "id": "U12.3",
+          "model": "책 + 이 + 있어요 → 책이 있어요.",
+          "guided": "책 + 이 + 있어요 → ___",
+          "target": "책이 있어요.",
+          "contrast": "책 이있어요.",
+          "cue": "가방 + 이 + 있어요",
+          "answer": "가방이 있어요.",
+          "wrong": [
+            "가방 이 있어요.",
+            "가방이있어요."
+          ],
+          "refs": [
+            "daily-write-orth-writing2-exist"
+          ],
+          "focus": {
+            "ko": "이와 가는 앞말에 붙여요",
+            "en": "Attach 이 or 가 to the noun.",
+            "ja": "이 と 가 は前の名詞につける",
+            "mn": "이, 가-г нэр үгтэй залгана",
+            "vi": "Viết liền 이 hoặc 가 với danh từ"
+          }
+        },
+        {
+          "id": "U12.4",
+          "model": "물 {yes} 우유 {yes} → 물이 있어요. 우유도 있어요.",
+          "guided": "물 {yes} 우유 {yes} → 물이 있어요. 우유___ 있어요.",
+          "target": "도",
+          "contrast": "만",
+          "cue": "책 {yes} 가방 {yes} → 책이 있어요. 가방___ 있어요.",
+          "answer": "도",
+          "wrong": [
+            "만",
+            "를"
+          ],
+          "refs": [
+            "daily-express-milk"
+          ],
+          "focus": {
+            "ko": "도 = 또 하나",
+            "en": "도 = also",
+            "ja": "도 = も",
+            "mn": "도 = бас",
+            "vi": "도 = cũng"
+          }
+        },
+        {
+          "id": "U12.5",
+          "model": "우유 {no} → 우유가 있어요? 아니요, 없어요.",
+          "guided": "우유 {no} → 우유가 있어요? ___",
+          "target": "아니요, 없어요.",
+          "contrast": "네, 있어요.",
+          "cue": "물 {no} · 우유 {yes} → 물이 있어요?",
+          "answer": "아니요, 물이 없어요.",
+          "wrong": [
+            "네, 물이 있어요.",
+            "아니요, 우유가 없어요."
+          ],
+          "refs": [
+            "daily-words-word-read-water"
+          ],
+          "focus": {
+            "ko": "있는지 답하기",
+            "en": "Say whether you have it.",
+            "ja": "あるかどうか答える",
+            "mn": "Байгаа эсэхийг хэлэх",
+            "vi": "Trả lời có hay không"
+          }
+        }
+      ]
+    },
+    {
+      "id": "U13",
+      "requires": [
+        "U12",
+        "U08"
+      ],
+      "title": {
+        "ko": "위치를 묻고 알려 주기",
+        "en": "Tell someone where to look",
+        "ja": "場所を伝える",
+        "mn": "Байршлыг хэлэх",
+        "vi": "Chỉ vị trí"
+      },
+      "steps": [
+        {
+          "id": "U13.1",
+          "model": "↑ 위 · ↓ 아래 → ↑ 책상 위",
+          "guided": "↑ 위 · ↓ 아래 → ↑ 책상 ___",
+          "target": "위",
+          "contrast": "아래",
+          "cue": "↓ 책상 ___",
+          "answer": "아래",
+          "wrong": [
+            "위",
+            "안"
+          ],
+          "refs": [
+            "daily-express-bag"
+          ],
+          "focus": {
+            "ko": "위 · 아래",
+            "en": "위 above · 아래 below",
+            "ja": "위 上 · 아래 下",
+            "mn": "위 дээр · 아래 доор",
+            "vi": "위 trên · 아래 dưới"
+          }
+        },
+        {
+          "id": "U13.2",
+          "model": "(●) → 상자 안에 공이 있어요.",
+          "guided": "(●) → 상자 ___에 공이 있어요.",
+          "target": "안",
+          "contrast": "밖",
+          "cue": "(열쇠) → 상자 ___에 열쇠가 있어요.",
+          "answer": "안",
+          "wrong": [
+            "밖",
+            "아래"
+          ],
+          "refs": [
+            "daily-listen-v3-listen-wallet"
+          ],
+          "focus": {
+            "ko": "안 · 밖",
+            "en": "안 inside · 밖 outside",
+            "ja": "안 中 · 밖 外",
+            "mn": "안 дотор · 밖 гадна",
+            "vi": "안 trong · 밖 ngoài"
+          }
+        },
+        {
+          "id": "U13.3",
+          "model": "책이 책상 위에 있어요.",
+          "guided": "책이 책상 위___ 있어요.",
+          "target": "에",
+          "contrast": "를",
+          "cue": "공이 상자 안___ 있어요.",
+          "answer": "에",
+          "wrong": [
+            "를",
+            "도"
+          ],
+          "refs": [
+            "daily-write-orth-book_location"
+          ],
+          "focus": {
+            "ko": "장소 + 에 있어요",
+            "en": "Location + 에 있어요",
+            "ja": "場所 + 에 있어요",
+            "mn": "Байршил + 에 있어요",
+            "vi": "Nơi chốn + 에 있어요"
+          }
+        },
+        {
+          "id": "U13.4",
+          "model": "열쇠가 어디에 있어요? → 가방 안에 있어요.",
+          "guided": "열쇠가 어디에 있어요? → ___",
+          "target": "가방 안에 있어요.",
+          "contrast": "열쇠예요.",
+          "cue": "책상 ↑ {book} · 책이 어디에 있어요?",
+          "answer": "책상 위에 있어요.",
+          "wrong": [
+            "책이에요.",
+            "가방 안에 있어요."
+          ],
+          "refs": [
+            "daily-write-v3-keys"
+          ],
+          "focus": {
+            "ko": "어디 = 장소",
+            "en": "어디 = where",
+            "ja": "어디 = どこ",
+            "mn": "어디 = хаана",
+            "vi": "어디 = ở đâu"
+          }
+        },
+        {
+          "id": "U13.5",
+          "model": "상자 ↑ 공 · 아래에 있어요? → 아니요, 위에 있어요.",
+          "guided": "상자 ↑ 공 · 아래에 있어요? → 아니요, ___",
+          "target": "위에 있어요.",
+          "contrast": "아래에 있어요.",
+          "cue": "상자 ↓ 열쇠 · 상자 안에 있어요?",
+          "answer": "아니요, 아래에 있어요.",
+          "wrong": [
+            "네, 안에 있어요.",
+            "아니요, 위에 있어요."
+          ],
+          "refs": [
+            "daily-express-v3-milk"
+          ],
+          "focus": {
+            "ko": "위치를 바로잡기",
+            "en": "Correct the location.",
+            "ja": "場所を訂正する",
+            "mn": "Байршлыг засах",
+            "vi": "Đính chính vị trí"
+          }
+        }
+      ]
+    },
+    {
+      "id": "U14",
+      "requires": [
+        "U12"
+      ],
+      "title": {
+        "ko": "일상 행동 말하기",
+        "en": "Everyday actions",
+        "ja": "日常の行動",
+        "mn": "Өдөр тутмын үйлдэл",
+        "vi": "Hoạt động thường ngày"
+      },
+      "steps": [
+        {
+          "id": "U14.1",
+          "model": "가다 → 가요 · 먹다 → 먹어요 · 공부하다 → 공부해요",
+          "guided": "가다 → ___ · 먹다 → 먹어요 · 공부하다 → 공부해요",
+          "target": "가요",
+          "contrast": "먹어요",
+          "cue": "공부하다 → ___",
+          "answer": "공부해요",
+          "wrong": [
+            "먹어요",
+            "가요"
+          ],
+          "refs": [
+            "daily-listen-v3-listen-pup"
+          ],
+          "focus": {
+            "ko": "가다 · 먹다 · 공부하다",
+            "en": "Go · eat · study",
+            "ja": "行く · 食べる · 勉強する",
+            "mn": "Явах · идэх · сурах",
+            "vi": "Đi · ăn · học"
+          }
+        },
+        {
+          "id": "U14.2",
+          "model": "물을 마셔요. 커피를 마셔요.",
+          "guided": "물___ 마셔요. 커피를 마셔요.",
+          "target": "을",
+          "contrast": "를",
+          "cue": "우유___ 마셔요.",
+          "answer": "를",
+          "wrong": [
+            "을",
+            "이"
+          ],
+          "refs": [
+            "daily-listen-detail-milk",
+            "daily-write-orth-writing2-object-reul"
+          ],
+          "focus": {
+            "ko": "받침이 있으면 을, 없으면 를",
+            "en": "Object · final consonant + 을, vowel + 를",
+            "ja": "パッチムあり 을 · なし 를",
+            "mn": "Гийгүүлэгчийн дараа 을 · эгшгийн дараа 를",
+            "vi": "Có phụ âm cuối + 을 · không có + 를"
+          }
+        },
+        {
+          "id": "U14.3",
+          "model": "집에 있어요. 집에서 쉬어요.",
+          "guided": "집에 있어요. 집___ 쉬어요.",
+          "target": "에서",
+          "contrast": "를",
+          "cue": "학교___ 공부해요.",
+          "answer": "에서",
+          "wrong": [
+            "에",
+            "를"
+          ],
+          "refs": [
+            "daily-listen-detail-home",
+            "daily-write-orth-writing2-place-eseo"
+          ],
+          "focus": {
+            "ko": "있어요 앞은 에 · 행동은 에서",
+            "en": "에 for location · 에서 for action",
+            "ja": "存在は 에 · 動作は 에서",
+            "mn": "Байршилд 에 · үйлдэлд 에서",
+            "vi": "Vị trí dùng 에 · hành động dùng 에서"
+          }
+        },
+        {
+          "id": "U14.4",
+          "model": "읽다 → 지금 책을 읽고 있어요.",
+          "guided": "읽다 → 지금 책을 읽___",
+          "target": "고 있어요.",
+          "contrast": "었어요.",
+          "cue": "먹다 → 지금 밥을 먹___",
+          "answer": "고 있어요.",
+          "wrong": [
+            "을 거예요.",
+            "었어요."
+          ],
+          "refs": [
+            "daily-listen-line-hear-park"
+          ],
+          "focus": {
+            "ko": "지금 하는 중",
+            "en": "Happening right now",
+            "ja": "今していること",
+            "mn": "Одоо хийж байгаа",
+            "vi": "Đang diễn ra"
+          }
+        },
+        {
+          "id": "U14.5",
+          "model": "집 · 먹다 → 집에서 밥을 먹어요.",
+          "guided": "집 · 먹다 → 집에서 밥을 ___",
+          "target": "먹어요.",
+          "contrast": "읽어요.",
+          "cue": "도서관 · {book} 읽다 → 친구가 ___",
+          "answer": "도서관에서 책을 읽어요.",
+          "wrong": [
+            "도서관에 책이 있어요.",
+            "집에서 책을 읽어요."
+          ],
+          "refs": [
+            "daily-listen-line-hear-home"
+          ],
+          "focus": {
+            "ko": "어디에서 무엇을 해요?",
+            "en": "Where and what are they doing?",
+            "ja": "どこで何をしていますか。",
+            "mn": "Хаана юу хийж байна вэ?",
+            "vi": "Đang làm gì ở đâu?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "U15",
+      "requires": [
+        "U12",
+        "U08"
+      ],
+      "title": {
+        "ko": "수량과 요청",
+        "en": "Ask for a quantity",
+        "ja": "数を伝えて注文する",
+        "mn": "Тоо хэмжээгээр захиалах",
+        "vi": "Gọi món theo số lượng"
+      },
+      "steps": [
+        {
+          "id": "U15.1",
+          "model": "1 한 개 · 2 두 개 · 3 세 개",
+          "guided": "1 한 개 · 2 ___ · 3 세 개",
+          "target": "두 개",
+          "contrast": "세 개",
+          "cue": "{apple3} → 사과 ___",
+          "answer": "세 개",
+          "wrong": [
+            "한 개",
+            "두 개"
+          ],
+          "refs": [
+            "daily-express-v3-pouch"
+          ],
+          "focus": {
+            "ko": "개로 세기",
+            "en": "Count items with 개",
+            "ja": "個数を 개 で数える",
+            "mn": "Ширхгийг 개-ээр тоолох",
+            "vi": "Đếm đồ vật bằng 개"
+          }
+        },
+        {
+          "id": "U15.2",
+          "model": "{bottle} 물 한 병 · {coffee} 커피 한 잔",
+          "guided": "{bottle} 물 한 병 · {coffee} 커피 한 ___",
+          "target": "잔",
+          "contrast": "병",
+          "cue": "{bottle2} 물 두 ___",
+          "answer": "병",
+          "wrong": [
+            "잔",
+            "명"
+          ],
+          "refs": [
+            "daily-write-orth-bottles"
+          ],
+          "focus": {
+            "ko": "병 · 잔",
+            "en": "병 bottle · 잔 cup",
+            "ja": "병 本 · 잔 杯",
+            "mn": "병 шил · 잔 аяга",
+            "vi": "병 chai · 잔 cốc"
+          }
+        },
+        {
+          "id": "U15.3",
+          "model": "{apple} → 사과 한 개 주세요.",
+          "guided": "{apple} → 사과 한 개 ___",
+          "target": "주세요.",
+          "contrast": "있어요.",
+          "cue": "{apple2} → 사과 ___ 주세요.",
+          "answer": "두 개",
+          "wrong": [
+            "세 개",
+            "한 개"
+          ],
+          "refs": [
+            "daily-write-water"
+          ],
+          "focus": {
+            "ko": "주세요로 주문하기",
+            "en": "Order with 주세요 (please give me).",
+            "ja": "주세요 で注文する",
+            "mn": "주세요 гэж захиалах",
+            "vi": "Gọi món bằng 주세요"
+          }
+        },
+        {
+          "id": "U15.4",
+          "model": "{bread} + {bottle2} → 빵 한 개, 물 두 병",
+          "guided": "{bread} + {bottle2} → 빵 한 개, 물 ___",
+          "target": "두 병",
+          "contrast": "한 병",
+          "cue": "{bread2} + {bottle}",
+          "answer": "빵 두 개, 물 한 병",
+          "wrong": [
+            "빵 한 개, 물 두 병",
+            "빵 두 개, 물 두 병"
+          ],
+          "refs": [
+            "daily-listen-v3-listen-ticket"
+          ],
+          "focus": {
+            "ko": "수량을 각각 확인하기",
+            "en": "Match each quantity.",
+            "ja": "それぞれの数を確認",
+            "mn": "Тоо бүрийг тааруулах",
+            "vi": "Khớp từng số lượng"
+          }
+        },
+        {
+          "id": "U15.5",
+          "model": "{apple} + {apple} → 사과 한 개 더 주세요.",
+          "guided": "{apple} + {apple} → 사과 한 개 ___ 주세요.",
+          "target": "더",
+          "contrast": "말고",
+          "cue": "{bottle2} + {bottle} → 물 ___ 더 주세요.",
+          "answer": "한 병",
+          "wrong": [
+            "세 병",
+            "두 병"
+          ],
+          "refs": [
+            "daily-listen-line-hear-water"
+          ],
+          "focus": {
+            "ko": "더 = 추가로",
+            "en": "Ask only for the extra amount.",
+            "ja": "追加分だけ頼む",
+            "mn": "Зөвхөн нэмэх хэмжээгээр захиалах",
+            "vi": "Chỉ gọi thêm phần cần thêm"
+          }
+        }
+      ]
+    },
+    {
+      "id": "U16",
+      "requires": [
+        "U15"
+      ],
+      "title": {
+        "ko": "시간과 날짜 맞추기",
+        "en": "Dates and times",
+        "ja": "日にちと時間",
+        "mn": "Өдөр, цаг",
+        "vi": "Ngày và giờ"
+      },
+      "steps": [
+        {
+          "id": "U16.1",
+          "model": "2:00 두 시 · 3:00 세 시 · 4:00 네 시",
+          "guided": "2:00 두 시 · 3:00 ___ · 4:00 네 시",
+          "target": "세 시",
+          "contrast": "두 시",
+          "cue": "4:00",
+          "answer": "네 시",
+          "wrong": [
+            "두 시",
+            "세 시"
+          ],
+          "refs": [
+            "daily-listen-detail-three"
+          ],
+          "focus": {
+            "ko": "시간 읽기",
+            "en": "Telling time · 시 means o’clock",
+            "ja": "時刻を読む · 시 は時",
+            "mn": "Цаг хэлэх · 시 нь цаг",
+            "vi": "Đọc giờ · 시 là giờ"
+          }
+        },
+        {
+          "id": "U16.2",
+          "model": "3:15 세 시 십오 분 · 3:30 세 시 반",
+          "guided": "3:15 세 시 십오 분 · 3:30 세 시 ___",
+          "target": "반",
+          "contrast": "십오 분",
+          "cue": "2:30",
+          "answer": "두 시 반",
+          "wrong": [
+            "두 시 십오 분",
+            "세 시 반"
+          ],
+          "refs": [
+            "daily-listen-v3-listen-clock"
+          ],
+          "focus": {
+            "ko": "분과 반",
+            "en": "분 = minute · 반 = half past",
+            "ja": "분 は分 · 반 は半",
+            "mn": "분 = минут · 반 = хагас",
+            "vi": "분 là phút · 반 là rưỡi"
+          }
+        },
+        {
+          "id": "U16.3",
+          "model": "오늘 월요일 → 내일 화요일 → 모레 수요일",
+          "guided": "오늘 월요일 → 내일 ___ → 모레 수요일",
+          "target": "화요일",
+          "contrast": "수요일",
+          "cue": "오늘 화요일 → 내일 ___",
+          "answer": "수요일",
+          "wrong": [
+            "월요일",
+            "화요일"
+          ],
+          "refs": [
+            "daily-listen-v3-listen-wed"
+          ],
+          "focus": {
+            "ko": "오늘 · 내일 · 모레",
+            "en": "Today · tomorrow · the day after",
+            "ja": "今日 · 明日 · あさって",
+            "mn": "Өнөөдөр · маргааш · нөгөөдөр",
+            "vi": "Hôm nay · ngày mai · ngày kia"
+          }
+        },
+        {
+          "id": "U16.4",
+          "model": "14:00 → 오후 두 시에 만나요.",
+          "guided": "14:00 → 오후 두 시___ 만나요.",
+          "target": "에",
+          "contrast": "를",
+          "cue": "15:00 · 몇 시에 만나요?",
+          "answer": "오후 세 시에 만나요.",
+          "wrong": [
+            "오전 세 시에 만나요.",
+            "오후 두 시에 만나요."
+          ],
+          "refs": [
+            "daily-express-clock"
+          ],
+          "focus": {
+            "ko": "몇 시에 만나요?",
+            "en": "When shall we meet?",
+            "ja": "何時に会いますか。",
+            "mn": "Хэдэн цагт уулзах вэ?",
+            "vi": "Mấy giờ gặp nhau?"
+          }
+        },
+        {
+          "id": "U16.5",
+          "model": "14:30 → 오후 두 시 반",
+          "guided": "14:30 → ___",
+          "target": "오후 두 시 반",
+          "contrast": "오전 두 시 반",
+          "cue": "15:30 · 몇 시에 만나요?",
+          "answer": "오후 세 시 반에 만나요.",
+          "wrong": [
+            "오전 세 시 반에 만나요.",
+            "오후 세 시에 만나요."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-visit"
+          ],
+          "focus": {
+            "ko": "오전과 오후",
+            "en": "오전 = AM · 오후 = PM",
+            "ja": "오전 は午前 · 오후 は午後",
+            "mn": "오전 = үдээс өмнө · 오후 = үдээс хойш",
+            "vi": "오전 là AM · 오후 là PM"
+          }
+        }
+      ]
+    },
+    {
+      "id": "U17",
+      "requires": [
+        "U13",
+        "U14"
+      ],
+      "title": {
+        "ko": "이동과 길 찾기",
+        "en": "Directions and travel",
+        "ja": "移動と道案内",
+        "mn": "Зүг чиг ба зам",
+        "vi": "Đi lại và chỉ đường"
+      },
+      "steps": [
+        {
+          "id": "U17.1",
+          "model": "집 → 공원 · 공원에 가요.",
+          "guided": "집 → 공원 · 공원에 ___.",
+          "target": "가요",
+          "contrast": "있어요",
+          "cue": "집 → 학교 · 어디에 가요?",
+          "answer": "학교에 가요.",
+          "wrong": [
+            "집에 가요.",
+            "공원에 가요."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-school"
+          ],
+          "focus": {
+            "ko": "어디에 가요?",
+            "en": "Where are you going?",
+            "ja": "どこに行きますか。",
+            "mn": "Хаашаа явж байна вэ?",
+            "vi": "Bạn đang đi đâu?"
+          }
+        },
+        {
+          "id": "U17.2",
+          "model": "집 → 학교 · 집에서 학교까지 걸어요.",
+          "guided": "집 → 학교 · 집에서 학교___ 걸어요.",
+          "target": "까지",
+          "contrast": "부터",
+          "cue": "역 → 공원 · 어디에서 어디까지 걸어요?",
+          "answer": "역에서 공원까지요.",
+          "wrong": [
+            "공원에서 역까지요.",
+            "역에서 집까지요."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-walk"
+          ],
+          "focus": {
+            "ko": "출발과 도착",
+            "en": "에서 = from · 까지 = to",
+            "ja": "에서 は起点 · 까지 は終点",
+            "mn": "에서 = хаанаас · 까지 = хүртэл",
+            "vi": "에서 là từ · 까지 là đến"
+          }
+        },
+        {
+          "id": "U17.3",
+          "model": "버스로 가요. 지하철로 가요.",
+          "guided": "버스___ 가요. 지하철로 가요.",
+          "target": "로",
+          "contrast": "을",
+          "cue": "택시 · 어떻게 가요?",
+          "answer": "택시로 가요.",
+          "wrong": [
+            "버스로 가요.",
+            "걸어서 가요."
+          ],
+          "refs": [
+            "daily-write-orth-writing2-by-subway",
+            "daily-listen-v3-listen-ride"
+          ],
+          "focus": {
+            "ko": "교통수단",
+            "en": "Travel by bus or subway",
+            "ja": "バスや地下鉄での移動",
+            "mn": "Автобус эсвэл метрогоор явах",
+            "vi": "Đi bằng xe buýt hay tàu điện ngầm"
+          }
+        },
+        {
+          "id": "U17.4",
+          "model": "← 왼쪽으로 · → 오른쪽으로",
+          "guided": "← ___으로 · → 오른쪽으로",
+          "target": "왼쪽",
+          "contrast": "오른쪽",
+          "cue": "→ 어느 쪽으로 가요?",
+          "answer": "오른쪽으로 가세요.",
+          "wrong": [
+            "왼쪽으로 가세요.",
+            "뒤로 가세요."
+          ],
+          "refs": [
+            "daily-write-turn"
+          ],
+          "focus": {
+            "ko": "방향 찾기",
+            "en": "왼쪽 left · 오른쪽 right",
+            "ja": "왼쪽 左 · 오른쪽 右",
+            "mn": "왼쪽 зүүн · 오른쪽 баруун",
+            "vi": "왼쪽 bên trái · 오른쪽 bên phải"
+          }
+        },
+        {
+          "id": "U17.5",
+          "model": "집 → 역 · ← → 역에서 왼쪽으로",
+          "guided": "집 → 역 · ← → 역에서 ___으로",
+          "target": "왼쪽",
+          "contrast": "오른쪽",
+          "cue": "집 → 역 · →",
+          "answer": "역까지 가서 오른쪽으로 가세요.",
+          "wrong": [
+            "집에서 왼쪽으로 가세요.",
+            "역까지 가서 왼쪽으로 가세요."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-turn"
+          ],
+          "focus": {
+            "ko": "길 안내",
+            "en": "Say where to turn.",
+            "ja": "曲がる場所を伝える",
+            "mn": "Хаана эргэхийг хэлэх",
+            "vi": "Chỉ chỗ rẽ"
+          }
+        }
+      ]
+    },
+    {
+      "id": "U18",
+      "requires": [
+        "U14",
+        "U16"
+      ],
+      "title": {
+        "ko": "지난 일과 계획",
+        "en": "Past events and plans",
+        "ja": "過去と予定",
+        "mn": "Өнгөрсөн үйл явдал ба төлөвлөгөө",
+        "vi": "Việc đã làm và dự định"
+      },
+      "steps": [
+        {
+          "id": "U18.1",
+          "model": "먹어요 → 먹었어요 · 가요 → 갔어요",
+          "guided": "먹어요 → 먹었어요 · 가요 → ___",
+          "target": "갔어요",
+          "contrast": "갈 거예요",
+          "cue": "어제 빵을 ___",
+          "answer": "먹었어요.",
+          "wrong": [
+            "먹을 거예요.",
+            "먹고 있어요."
+          ],
+          "refs": [
+            "daily-write-orth-v3-past-1"
+          ],
+          "focus": {
+            "ko": "어제 한 일",
+            "en": "Yesterday · past actions",
+            "ja": "昨日したこと",
+            "mn": "Өчигдөр хийсэн зүйл",
+            "vi": "Việc đã làm hôm qua"
+          }
+        },
+        {
+          "id": "U18.2",
+          "model": "가다 → 갈 거예요 · 먹다 → 먹을 거예요",
+          "guided": "가다 → ___ · 먹다 → 먹을 거예요",
+          "target": "갈 거예요",
+          "contrast": "갔어요",
+          "cue": "내일 뭘 먹을 거예요? → 내일 김밥을 ___",
+          "answer": "먹을 거예요.",
+          "wrong": [
+            "먹었어요.",
+            "갔어요."
+          ],
+          "refs": [
+            "daily-write-orth-v3-space-future-1"
+          ],
+          "focus": {
+            "ko": "내일 할 일",
+            "en": "Tomorrow · plans",
+            "ja": "明日の予定",
+            "mn": "Маргаашийн төлөвлөгөө",
+            "vi": "Dự định ngày mai"
+          }
+        },
+        {
+          "id": "U18.3",
+          "model": "보다 → 볼 거예요.",
+          "guided": "보다 → ___",
+          "target": "볼 거예요.",
+          "contrast": "볼거예요.",
+          "cue": "내일은 집에서 ___",
+          "answer": "쉴 거예요.",
+          "wrong": [
+            "쉴거예요.",
+            "쉴 거에요."
+          ],
+          "refs": [
+            "daily-write-orth-meet_future"
+          ],
+          "focus": {
+            "ko": "띄어쓰기",
+            "en": "Leave a space before 거예요.",
+            "ja": "거예요 の前に空白を入れる",
+            "mn": "거예요-ийн өмнө зай авна",
+            "vi": "Viết cách trước 거예요"
+          }
+        },
+        {
+          "id": "U18.4",
+          "model": "밥 → 학교 · 밥을 먹고 학교에 갔어요.",
+          "guided": "밥 → 학교 · 밥을 먹___ 학교에 갔어요.",
+          "target": "고",
+          "contrast": "지만",
+          "cue": "학교 → 집 · 먼저 어디에 갔어요?",
+          "answer": "학교에 갔어요.",
+          "wrong": [
+            "집에 갔어요.",
+            "공원에 갔어요."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-saturday"
+          ],
+          "focus": {
+            "ko": "행동의 순서",
+            "en": "Connect actions in order with 고.",
+            "ja": "고 で動作を順につなぐ",
+            "mn": "Үйлдлийг 고-оор дараалуулан холбоно",
+            "vi": "Nối hành động theo thứ tự bằng 고"
+          }
+        },
+        {
+          "id": "U18.5",
+          "model": "어제는 일했어요. 내일은 쉴 거예요.",
+          "guided": "어제는 일했어요. 내일은 ___",
+          "target": "쉴 거예요.",
+          "contrast": "쉬었어요.",
+          "cue": "어제 공부 · 내일 여행 → 내일 뭐 할 거예요?",
+          "answer": "여행할 거예요.",
+          "wrong": [
+            "공부했어요.",
+            "여행했어요."
+          ],
+          "refs": [
+            "daily-write-train"
+          ],
+          "focus": {
+            "ko": "과거와 계획",
+            "en": "Tell past events and plans apart.",
+            "ja": "過去と予定を見分ける",
+            "mn": "Өнгөрсөн ба төлөвлөсөн үйлийг ялгах",
+            "vi": "Phân biệt quá khứ và dự định"
+          }
+        }
+      ]
+    },
+    {
+      "id": "U19",
+      "requires": [
+        "U14",
+        "U15"
+      ],
+      "title": {
+        "ko": "선호와 선택",
+        "en": "Preferences and alternatives",
+        "ja": "好みと選択",
+        "mn": "Дуртай зүйл ба сонголт",
+        "vi": "Sở thích và lựa chọn"
+      },
+      "steps": [
+        {
+          "id": "U19.1",
+          "model": "사과 {yes} → 사과를 좋아해요.",
+          "guided": "사과 {yes} → 사과를 ___",
+          "target": "좋아해요.",
+          "contrast": "싫어해요.",
+          "cue": "커피 {yes} 차 {no} · 뭘 좋아해요?",
+          "answer": "커피를 좋아해요.",
+          "wrong": [
+            "차를 좋아해요.",
+            "커피를 싫어해요."
+          ],
+          "refs": [
+            "daily-words-words2-fruit"
+          ],
+          "focus": {
+            "ko": "좋아하는 것",
+            "en": "좋아해요 = I like it",
+            "ja": "좋아해요 = 好きです",
+            "mn": "좋아해요 = дуртай",
+            "vi": "좋아해요 = thích"
+          }
+        },
+        {
+          "id": "U19.2",
+          "model": "쉬다 → 쉬고 싶어요.",
+          "guided": "쉬다 → 쉬___",
+          "target": "고 싶어요.",
+          "contrast": "었어요.",
+          "cue": "지금 원하는 것 · 자다",
+          "answer": "자고 싶어요.",
+          "wrong": [
+            "잤어요.",
+            "잘 수 없어요."
+          ],
+          "refs": [
+            "daily-write-orth-writing2-want-to"
+          ],
+          "focus": {
+            "ko": "하고 싶은 일",
+            "en": "고 싶어요 = I want to…",
+            "ja": "고 싶어요 = 〜したいです",
+            "mn": "고 싶어요 = хиймээр байна",
+            "vi": "고 싶어요 = muốn làm"
+          }
+        },
+        {
+          "id": "U19.3",
+          "model": "가기 싫어요 → 안 가요. 길이 막혔어요 → 못 가요.",
+          "guided": "가기 싫어요 → 안 가요. 길이 막혔어요 → ___ 가요.",
+          "target": "못",
+          "contrast": "잘",
+          "cue": "발을 다쳐서 ___ 걸어요.",
+          "answer": "못",
+          "wrong": [
+            "꼭",
+            "빨리"
+          ],
+          "refs": [
+            "daily-write-orth-negation"
+          ],
+          "focus": {
+            "ko": "안과 못",
+            "en": "안 = don’t · 못 = can’t",
+            "ja": "안 はしない · 못 はできない",
+            "mn": "안 = хийхгүй · 못 = чадахгүй",
+            "vi": "안 là không · 못 là không thể"
+          }
+        },
+        {
+          "id": "U19.4",
+          "model": "이거 {no} 저거 {yes} → 이거 말고 저거 주세요.",
+          "guided": "이거 {no} 저거 {yes} → 이거 ___ 저거 주세요.",
+          "target": "말고",
+          "contrast": "하고",
+          "cue": "우유 {no} 물 {yes}",
+          "answer": "우유 말고 물 주세요.",
+          "wrong": [
+            "물 말고 우유 주세요.",
+            "물하고 우유 주세요."
+          ],
+          "refs": [
+            "daily-express-v3-mug"
+          ],
+          "focus": {
+            "ko": "다른 것 고르기",
+            "en": "A 말고 B = B instead of A",
+            "ja": "A 말고 B = AではなくB",
+            "mn": "A 말고 B = А-ийн оронд Б",
+            "vi": "A 말고 B = chọn B thay vì A"
+          }
+        },
+        {
+          "id": "U19.5",
+          "model": "빵 {no} 사과 2 → 빵 말고 사과 두 개 주세요.",
+          "guided": "빵 {no} 사과 2 → 빵 말고 사과 ___ 주세요.",
+          "target": "두 개",
+          "contrast": "한 개",
+          "cue": "차 {no} 커피 1",
+          "answer": "차 말고 커피 한 잔 주세요.",
+          "wrong": [
+            "커피 말고 차 한 잔 주세요.",
+            "차 말고 커피 두 잔 주세요."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-salad"
+          ],
+          "focus": {
+            "ko": "주문 바꾸기",
+            "en": "Change an order.",
+            "ja": "注文を変える",
+            "mn": "Захиалгыг өөрчлөх",
+            "vi": "Đổi món đã gọi"
+          }
+        }
+      ]
+    },
+    {
+      "id": "U20",
+      "requires": [
+        "U18",
+        "U19"
+      ],
+      "title": {
+        "ko": "이유 말하기",
+        "en": "Explain a reason",
+        "ja": "理由を説明する",
+        "mn": "Шалтгаанаа тайлбарлах",
+        "vi": "Nêu lý do"
+      },
+      "steps": [
+        {
+          "id": "U20.1",
+          "model": "왜 쉬었어요? → 피곤해서요.",
+          "guided": "왜 쉬었어요? → ___",
+          "target": "피곤해서요.",
+          "contrast": "어제요.",
+          "cue": "왜 늦었어요?",
+          "answer": "길이 막혀서요.",
+          "wrong": [
+            "아홉 시예요.",
+            "학교에서요."
+          ],
+          "refs": [
+            "daily-listen-listen2-late-traffic"
+          ]
+        },
+        {
+          "id": "U20.2",
+          "model": "아프다 → 아파서 쉬어요.",
+          "guided": "아프다 → ___ 쉬어요.",
+          "target": "아파서",
+          "contrast": "아프고 싶어서",
+          "cue": "배가 아파요. 그래서 병원에 가요. → 배가 ___ 병원에 가요.",
+          "answer": "아파서",
+          "wrong": [
+            "아프지만",
+            "아프려고"
+          ],
+          "refs": [
+            "daily-write-orth-writing2-because-of"
+          ]
+        },
+        {
+          "id": "U20.3",
+          "model": "일이 있어서 못 가요.",
+          "guided": "일이 ___ 못 가요.",
+          "target": "있어서",
+          "contrast": "없도록",
+          "cue": "시간이 없어요. 그래서 못 만나요.",
+          "answer": "시간이 없어서 못 만나요.",
+          "wrong": [
+            "시간이 있어서 만나요.",
+            "시간이 생기면 만나요."
+          ],
+          "refs": [
+            "daily-write-payment"
+          ]
+        },
+        {
+          "id": "U20.4",
+          "model": "가고 싶지만 시간이 없어요.",
+          "guided": "가고 싶___ 시간이 없어요.",
+          "target": "지만",
+          "contrast": "으려고",
+          "cue": "먹고 싶어요. 그런데 배가 불러요.",
+          "answer": "먹고 싶지만 배가 불러요.",
+          "wrong": [
+            "먹기 전에 배가 고파요.",
+            "배가 고파서 먹어요."
+          ],
+          "refs": [
+            "daily-express-v3-choir"
+          ]
+        },
+        {
+          "id": "U20.5",
+          "model": "비가 와서 늦었어요.",
+          "guided": "비가 와서 ___",
+          "target": "늦었어요.",
+          "contrast": "맑아요.",
+          "cue": "교통 체증 → 20분 지각 · 왜 늦었어요?",
+          "answer": "길이 막혀서 늦었어요.",
+          "wrong": [
+            "길이 막혀서 일찍 왔어요.",
+            "늦어서 길이 막혔어요."
+          ],
+          "refs": [
+            "daily-express-appointment"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U21",
+      "requires": [
+        "U16",
+        "U20"
+      ],
+      "title": {
+        "ko": "일정 바꾸기",
+        "en": "Change an appointment",
+        "ja": "約束を変更する",
+        "mn": "Уулзалтыг өөрчлөх",
+        "vi": "Đổi lịch hẹn"
+      },
+      "steps": [
+        {
+          "id": "U21.1",
+          "model": "2:00 제안 → 두 시에 만날까요?",
+          "guided": "2:00 제안 → 두 시에 ___",
+          "target": "만날까요?",
+          "contrast": "만났어요.",
+          "cue": "3:00 제안",
+          "answer": "세 시에 만날까요?",
+          "wrong": [
+            "두 시에 만날까요?",
+            "세 시에 만났어요."
+          ],
+          "refs": [
+            "daily-express-v3-film"
+          ]
+        },
+        {
+          "id": "U21.2",
+          "model": "세 시를 한 시간 앞당기면 두 시예요.",
+          "guided": "세 시를 한 시간 앞당기면 ___예요.",
+          "target": "두 시",
+          "contrast": "네 시",
+          "cue": "네 시를 한 시간 늦추면 몇 시예요?",
+          "answer": "다섯 시",
+          "wrong": [
+            "세 시",
+            "네 시"
+          ],
+          "refs": [
+            "daily-words-shift_earlier",
+            "daily-words-shift_later"
+          ]
+        },
+        {
+          "id": "U21.3",
+          "model": "오늘 {no} 내일 {yes} → 오늘은 어렵고 내일은 괜찮아요.",
+          "guided": "오늘 {no} 내일 {yes} → 오늘은 어렵고 내일은 ___",
+          "target": "괜찮아요.",
+          "contrast": "안 돼요.",
+          "cue": "금요일 {no} 토요일 {yes}",
+          "answer": "금요일 대신 토요일은 어때요?",
+          "wrong": [
+            "토요일 대신 금요일은 어때요?",
+            "둘 다 안 돼요."
+          ],
+          "refs": [
+            "daily-listen-listen2-clinic-reschedule"
+          ]
+        },
+        {
+          "id": "U21.4",
+          "model": "2시 역 → 2시 공원 · 장소만 바뀌었어요.",
+          "guided": "2시 역 → 2시 공원 · ___만 바뀌었어요.",
+          "target": "장소",
+          "contrast": "시간",
+          "cue": "3시 카페 → 4시 카페 · 무엇이 바뀌었어요?",
+          "answer": "시간만요.",
+          "wrong": [
+            "장소만요.",
+            "둘 다요."
+          ],
+          "refs": [
+            "daily-listen-class-location"
+          ]
+        },
+        {
+          "id": "U21.5",
+          "model": "화요일 두 시 → 한 시간 뒤 · 화요일 세 시에 만나요.",
+          "guided": "화요일 두 시 → 한 시간 뒤 · ___에 만나요.",
+          "target": "화요일 세 시",
+          "contrast": "수요일 두 시",
+          "cue": "금요일 세 시예요. 한 시간만 늦추고 장소는 그대로 할까요?",
+          "answer": "금요일 네 시에 같은 곳에서 만나요.",
+          "wrong": [
+            "금요일 두 시에 같은 곳에서 만나요.",
+            "토요일 네 시에 같은 곳에서 만나요."
+          ],
+          "refs": [
+            "daily-write-clock_change"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U22",
+      "requires": [
+        "U18",
+        "U20"
+      ],
+      "title": {
+        "ko": "경험과 방법 공유",
+        "en": "Ask about experience and instructions",
+        "ja": "経験と方法を尋ねる",
+        "mn": "Туршлага ба арга асуух",
+        "vi": "Hỏi về trải nghiệm và cách làm"
+      },
+      "steps": [
+        {
+          "id": "U22.1",
+          "model": "부산에 가 본 적이 있어요.",
+          "guided": "부산에 가 ___",
+          "target": "본 적이 있어요.",
+          "contrast": "본 적을 있어요.",
+          "cue": "스케이트는 오늘이 처음이에요.",
+          "answer": "아직 타 본 적이 없어요.",
+          "wrong": [
+            "여러 번 타 봤어요.",
+            "어제도 탔어요."
+          ],
+          "refs": [
+            "daily-express-v3-island",
+            "daily-write-orth-writing2-experience"
+          ]
+        },
+        {
+          "id": "U22.2",
+          "model": "처음이라면 한번 써 보세요.",
+          "guided": "처음이라면 한번 써 ___",
+          "target": "보세요.",
+          "contrast": "봤어요.",
+          "cue": "이 차는 처음이에요. → 마시라고 권하세요.",
+          "answer": "한번 마셔 보세요.",
+          "wrong": [
+            "마셔 봤어요.",
+            "안 마실래요."
+          ],
+          "refs": []
+        },
+        {
+          "id": "U22.3",
+          "model": "신청 방법 → 어떻게 신청해요?",
+          "guided": "신청 방법 → ___ 신청해요?",
+          "target": "어떻게",
+          "contrast": "언제",
+          "cue": "사용 방법을 묻고 싶어요.",
+          "answer": "어떻게 써요?",
+          "wrong": [
+            "언제 샀어요?",
+            "얼마예요?"
+          ],
+          "refs": []
+        },
+        {
+          "id": "U22.4",
+          "model": "로그인 → 이름 입력 · 로그인한 다음에 이름을 쓰세요.",
+          "guided": "로그인 → 이름 입력 · 로그인한 ___ 이름을 쓰세요.",
+          "target": "다음에",
+          "contrast": "전에",
+          "cue": "결제 → 표 받기 · 먼저 할 일은?",
+          "answer": "결제하기",
+          "wrong": [
+            "표 받기",
+            "표 돌려주기"
+          ],
+          "refs": [
+            "daily-listen-v3-listen-recycle"
+          ]
+        },
+        {
+          "id": "U22.5",
+          "model": "처음이에요. 방법을 알려 주세요.",
+          "guided": "처음이에요. 방법을 ___",
+          "target": "알려 주세요.",
+          "contrast": "알아요.",
+          "cue": "처음 쓰는 기계예요. 사용법을 물어보세요.",
+          "answer": "처음 써 봐요. 어떻게 쓰는지 알려 주세요.",
+          "wrong": [
+            "자주 써요. 제가 알려 드릴게요.",
+            "언제 고장 났어요?"
+          ],
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "U23",
+      "requires": [
+        "U20",
+        "U22"
+      ],
+      "title": {
+        "ko": "허락과 규칙",
+        "en": "Permission and rules",
+        "ja": "許可と規則",
+        "mn": "Зөвшөөрөл ба дүрэм",
+        "vi": "Xin phép và quy định"
+      },
+      "steps": [
+        {
+          "id": "U23.1",
+          "model": "여기 앉아도 돼요?",
+          "guided": "여기 앉아___",
+          "target": "도 돼요?",
+          "contrast": "야 해요.",
+          "cue": "사진 촬영 · 허락을 구하세요.",
+          "answer": "사진을 찍어도 돼요?",
+          "wrong": [
+            "사진을 찍었어요.",
+            "사진은 안 돼요."
+          ],
+          "refs": [
+            "daily-write-v3-sitting"
+          ]
+        },
+        {
+          "id": "U23.2",
+          "model": "필수 → 학생증을 보여 줘야 해요.",
+          "guided": "필수 → 학생증을 보여 ___",
+          "target": "줘야 해요.",
+          "contrast": "주지 마세요.",
+          "cue": "안전모 착용 필수",
+          "answer": "안전모를 써야 해요.",
+          "wrong": [
+            "안전모를 벗어야 해요.",
+            "안전모는 선택이에요."
+          ],
+          "refs": [
+            "daily-listen-listen2-pool-cap"
+          ]
+        },
+        {
+          "id": "U23.3",
+          "model": "금지 → 가면 안 돼요. 선택 → 안 가도 돼요.",
+          "guided": "금지 → 가면 안 돼요. 선택 → ___",
+          "target": "안 가도 돼요.",
+          "contrast": "가면 안 돼요.",
+          "cue": "참석은 선택이에요.",
+          "answer": "안 와도 돼요.",
+          "wrong": [
+            "오면 안 돼요.",
+            "꼭 와야 해요."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-photo"
+          ]
+        },
+        {
+          "id": "U23.4",
+          "model": "되어요 → 돼요",
+          "guided": "되어요 → ___",
+          "target": "돼요",
+          "contrast": "되요",
+          "cue": "들어가도 ___?",
+          "answer": "돼요",
+          "wrong": [
+            "되요",
+            "되여"
+          ],
+          "refs": [
+            "daily-write-orth-allowed"
+          ]
+        },
+        {
+          "id": "U23.5",
+          "model": "예약 필수, 촬영 가능 → 예약한 뒤 찍어도 돼요.",
+          "guided": "예약 필수, 촬영 가능 → ___ 찍어도 돼요.",
+          "target": "예약한 뒤",
+          "contrast": "예약 없이",
+          "cue": "예약 필수 · 촬영 금지. 어떻게 해요?",
+          "answer": "예약하고 들어가서 촬영하지 않아요.",
+          "wrong": [
+            "예약 없이 들어가요.",
+            "예약하고 사진을 찍어요."
+          ],
+          "refs": [
+            "daily-express-v3-weekday"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U24",
+      "requires": [
+        "U19",
+        "U23"
+      ],
+      "title": {
+        "ko": "조건과 비교",
+        "en": "Conditions and comparisons",
+        "ja": "条件と比較",
+        "mn": "Нөхцөл ба харьцуулалт",
+        "vi": "Điều kiện và so sánh"
+      },
+      "steps": [
+        {
+          "id": "U24.1",
+          "model": "비가 오면 안에서 만나요.",
+          "guided": "비가 오___ 안에서 만나요.",
+          "target": "면",
+          "contrast": "도록",
+          "cue": "눈이 오면 취소합니다. 오늘 눈이 와요.",
+          "answer": "취소해요.",
+          "wrong": [
+            "예정대로 해요.",
+            "비가 와야 취소해요."
+          ],
+          "refs": [
+            "daily-write-v3-weekend"
+          ]
+        },
+        {
+          "id": "U24.2",
+          "model": "버스 50분 · 기차 30분 → 버스보다 기차가 빨라요.",
+          "guided": "버스 50분 · 기차 30분 → 버스보다 ___가 빨라요.",
+          "target": "기차",
+          "contrast": "버스",
+          "cue": "지하철 25분 · 버스 20분",
+          "answer": "지하철보다 버스가 빨라요.",
+          "wrong": [
+            "버스보다 지하철이 빨라요.",
+            "둘 다 같아요."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-trail"
+          ]
+        },
+        {
+          "id": "U24.3",
+          "model": "세 명 이상 → 세 명 포함",
+          "guided": "세 명 이상 → ___",
+          "target": "세 명 포함",
+          "contrast": "네 명부터",
+          "cue": "네 명 미만일 때 가능한 최대 인원은?",
+          "answer": "세 명",
+          "wrong": [
+            "네 명",
+            "다섯 명"
+          ],
+          "refs": [
+            "daily-listen-listen2-coupon-minimum"
+          ]
+        },
+        {
+          "id": "U24.4",
+          "model": "매일 열지만 월요일은 쉬어요.",
+          "guided": "매일 열지만 월요일은 ___",
+          "target": "쉬어요.",
+          "contrast": "마찬가지예요.",
+          "cue": "평일에 열지만 수요일은 쉽니다. 언제 갈까요?",
+          "answer": "화요일",
+          "wrong": [
+            "수요일",
+            "일요일"
+          ],
+          "refs": [
+            "daily-listen-v3-listen-train-pass"
+          ]
+        },
+        {
+          "id": "U24.5",
+          "model": "월요일 두 명 이상 · 2명 가능",
+          "guided": "월요일 두 명 이상 · 2명 ___",
+          "target": "가능",
+          "contrast": "불가",
+          "cue": "월요일에만 두 명 이상 할인 · 어느 팀이 받아요?",
+          "answer": "월요일 두 명",
+          "wrong": [
+            "화요일 세 명",
+            "월요일 한 명"
+          ],
+          "refs": [
+            "daily-express-library"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U25",
+      "requires": [
+        "U21",
+        "U23"
+      ],
+      "title": {
+        "ko": "관계에 맞게 부탁하기",
+        "en": "Polite and casual requests",
+        "ja": "相手に合わせて頼む",
+        "mn": "Хүндэтгэлтэй ба энгийн хүсэлт",
+        "vi": "Nhờ vả đúng vai"
+      },
+      "steps": [
+        {
+          "id": "U25.1",
+          "model": "동생이 와요. 선생님이 오세요.",
+          "guided": "동생이 와요. 선생님이 ___",
+          "target": "오세요.",
+          "contrast": "옵시다.",
+          "cue": "원장님이 지금 도착하다 · 주어 높임",
+          "answer": "원장님이 도착하셨어요.",
+          "wrong": [
+            "제가 도착했어요.",
+            "원장님이 도착했어."
+          ],
+          "refs": [
+            "daily-write-orth-v3-honor-1"
+          ]
+        },
+        {
+          "id": "U25.2",
+          "model": "선생님이 주세요. 제가 선생님께 드려요.",
+          "guided": "선생님이 주세요. 제가 선생님께 ___",
+          "target": "드려요.",
+          "contrast": "받아요.",
+          "cue": "학생 → 선생님 · 꽃을 건네요.",
+          "answer": "학생이 선생님께 꽃을 드려요.",
+          "wrong": [
+            "학생이 선생님께 꽃을 받아요.",
+            "선생님이 학생에게 꽃을 주세요."
+          ],
+          "refs": []
+        },
+        {
+          "id": "U25.3",
+          "model": "더 정중하게 → 문을 닫아 주실 수 있을까요?",
+          "guided": "더 정중하게 → 문을 닫아 ___",
+          "target": "주실 수 있을까요?",
+          "contrast": "줘.",
+          "cue": "처음 만난 분께 정중하게 자리 교환을 부탁해요.",
+          "answer": "혹시 자리를 바꿔 주실 수 있을까요?",
+          "wrong": [
+            "자리 바꿔.",
+            "자리 바꿀래?"
+          ],
+          "refs": [
+            "daily-write-wrong_order"
+          ]
+        },
+        {
+          "id": "U25.4",
+          "model": "친구끼리 반말 → 우리 내일 볼까?",
+          "guided": "친구끼리 반말 → 우리 내일 ___",
+          "target": "볼까?",
+          "contrast": "뵙겠습니다.",
+          "cue": "친한 친구에게 반말로 저녁을 제안하세요.",
+          "answer": "같이 저녁 먹을래?",
+          "wrong": [
+            "저녁 드셨습니까?",
+            "함께 드시겠어요?"
+          ],
+          "refs": []
+        },
+        {
+          "id": "U25.5",
+          "model": "부탁 → 혹시 날짜를 바꿔 주실 수 있을까요?",
+          "guided": "부탁 → 혹시 날짜를 바꿔 ___",
+          "target": "주실 수 있을까요?",
+          "contrast": "드렸어요.",
+          "cue": "선생님께 수업 시간 변경을 정중히 부탁해요.",
+          "answer": "혹시 시간을 바꿔 주실 수 있을까요?",
+          "wrong": [
+            "시간 좀 바꿔 줘.",
+            "시간을 그대로 두겠습니다."
+          ],
+          "refs": [
+            "daily-write-visit"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U26",
+      "requires": [
+        "U21",
+        "U22"
+      ],
+      "title": {
+        "ko": "경험을 이어 말하기",
+        "en": "Narrate events in order",
+        "ja": "出来事を順に話す",
+        "mn": "Үйл явдлыг дарааллаар ярих",
+        "vi": "Kể sự việc theo trình tự"
+      },
+      "steps": [
+        {
+          "id": "U26.1",
+          "model": "표 구매 → 출발 · 출발하기 전에 표를 샀어요.",
+          "guided": "표 구매 → 출발 · 출발하기 ___ 표를 샀어요.",
+          "target": "전에",
+          "contrast": "후에",
+          "cue": "짐 싸기 → 외출 · 외출하기 ___ 짐을 쌌어요.",
+          "answer": "전에",
+          "wrong": [
+            "후에",
+            "위해서만"
+          ],
+          "refs": []
+        },
+        {
+          "id": "U26.2",
+          "model": "집에 가는 길에 → 집에 가다가 친구를 만났어요.",
+          "guided": "집에 가는 길에 → 집에 가___ 친구를 만났어요.",
+          "target": "다가",
+          "contrast": "기 전에",
+          "cue": "버스를 기다리는 도중 비가 왔어요.",
+          "answer": "버스를 기다리다가 비가 왔어요.",
+          "wrong": [
+            "버스를 타고 나서 비가 왔어요.",
+            "기다리기 전에 비가 왔어요."
+          ],
+          "refs": [
+            "daily-express-v3-commute"
+          ]
+        },
+        {
+          "id": "U26.3",
+          "model": "어제 산 책 · 지금 읽는 책 · 내일 읽을 책",
+          "guided": "어제 산 책 · 지금 ___ 책 · 내일 읽을 책",
+          "target": "읽는",
+          "contrast": "읽은",
+          "cue": "어제 ___ 영화를 오늘 또 봐요.",
+          "answer": "본",
+          "wrong": [
+            "볼",
+            "보려는"
+          ],
+          "refs": []
+        },
+        {
+          "id": "U26.4",
+          "model": "이사한 지 두 달이 됐어요.",
+          "guided": "이사한 ___ 두 달이 됐어요.",
+          "target": "지",
+          "contrast": "중에",
+          "cue": "3월 1일 입사 · 오늘 6월 1일",
+          "answer": "입사한 지 석 달 됐어요.",
+          "wrong": [
+            "입사한 지 두 달 됐어요.",
+            "석 달 후에 입사해요."
+          ],
+          "refs": [
+            "daily-write-orth-elapsed",
+            "daily-write-orth-v3-space-timegap-3"
+          ]
+        },
+        {
+          "id": "U26.5",
+          "model": "분실 → 연락 → 회수 · 연락이 와서 찾았어요.",
+          "guided": "분실 → 연락 → 회수 · 연락이 와서 ___",
+          "target": "찾았어요.",
+          "contrast": "잃어버렸어요.",
+          "cue": "지갑 분실 → 역에서 전화 → 지갑 회수",
+          "answer": "지갑을 잃어버렸는데 역에서 연락이 와서 찾았어요.",
+          "wrong": [
+            "역에서 지갑을 찾은 뒤에 잃어버렸어요.",
+            "역에서 전화가 오기 전에 찾았어요."
+          ],
+          "refs": [
+            "daily-express-v3-wallet"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U27",
+      "requires": [
+        "U25",
+        "U26"
+      ],
+      "title": {
+        "ko": "간접 전달과 출처",
+        "en": "Report what others said",
+        "ja": "発言と出典を伝える",
+        "mn": "Бусдын үг ба эх сурвалж",
+        "vi": "Thuật lại lời nói và nguồn tin"
+      },
+      "steps": [
+        {
+          "id": "U27.1",
+          "model": "“비가 와요.” → 비가 온다고 해요.",
+          "guided": "“비가 와요.” → 비가 ___ 해요.",
+          "target": "온다고",
+          "contrast": "오냐고",
+          "cue": "“눈이 와요.” → 눈이 ___ 해요.",
+          "answer": "온다고",
+          "wrong": [
+            "오냐고",
+            "오라고"
+          ],
+          "refs": []
+        },
+        {
+          "id": "U27.2",
+          "model": "“어디예요?” → 어디냐고 물었어요.",
+          "guided": "“어디예요?” → 어디___ 물었어요.",
+          "target": "냐고",
+          "contrast": "라고",
+          "cue": "“언제 가요?” → 언제 ___ 물었어요.",
+          "answer": "가냐고",
+          "wrong": [
+            "가자고",
+            "가라고"
+          ],
+          "refs": []
+        },
+        {
+          "id": "U27.3",
+          "model": "“오세요.” → 오라고 · “같이 가요.” → 가자고",
+          "guided": "“오세요.” → 오라고 · “같이 가요.” → ___",
+          "target": "가자고",
+          "contrast": "가라고",
+          "cue": "“같이 먹자.” → 같이 ___ 했어요.",
+          "answer": "먹자고",
+          "wrong": [
+            "먹으라고",
+            "먹었냐고"
+          ],
+          "refs": []
+        },
+        {
+          "id": "U27.4",
+          "model": "공지에 따르면 내일 휴관입니다.",
+          "guided": "공지에 ___ 내일 휴관입니다.",
+          "target": "따르면",
+          "contrast": "대신",
+          "cue": "직원에게 직접 들은 소식으로 전하세요.",
+          "answer": "직원 말로는 내일 쉰대요.",
+          "wrong": [
+            "제가 보기엔 쉴 것 같아요.",
+            "친구의 추측이에요."
+          ],
+          "refs": []
+        },
+        {
+          "id": "U27.5",
+          "model": "민수 “열어요?” → 민수가 여냐고 물었어요.",
+          "guided": "민수 “열어요?” → 민수가 ___ 물었어요.",
+          "target": "여냐고",
+          "contrast": "열라고",
+          "cue": "민지 “내일 쉬어요?” · 직원 “내일 열어요.”",
+          "answer": "민지가 내일 쉬냐고 물었고 직원은 연다고 했어요.",
+          "wrong": [
+            "직원이 쉬냐고 묻고 민지가 답했어요.",
+            "민지가 쉬라고 했고 직원도 쉰다고 했어요."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-teammate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U28",
+      "requires": [
+        "U24",
+        "U27"
+      ],
+      "title": {
+        "ko": "불확실성과 추론",
+        "en": "Distinguish a guess from a fact",
+        "ja": "推測と事実を分ける",
+        "mn": "Таамаг ба баримтыг ялгах",
+        "vi": "Phân biệt suy đoán với sự thật"
+      },
+      "steps": [
+        {
+          "id": "U28.1",
+          "model": "불이 꺼졌어요. 아무도 없는 것 같아요.",
+          "guided": "불이 꺼졌어요. 아무도 없는 ___",
+          "target": "것 같아요.",
+          "contrast": "것으로 확정됐어요.",
+          "cue": "가게 문이 닫혀 있어요. 추측으로 말하세요.",
+          "answer": "오늘은 쉬는 것 같아요.",
+          "wrong": [
+            "오늘은 휴무로 확정됐어요.",
+            "오늘 문을 연 게 확실해요."
+          ],
+          "refs": [
+            "daily-words-words2-infer"
+          ]
+        },
+        {
+          "id": "U28.2",
+          "model": "가능성 → 길이 막힐 수도 있어요.",
+          "guided": "가능성 → 길이 막힐 ___",
+          "target": "수도 있어요.",
+          "contrast": "게 확실해요.",
+          "cue": "확정되지 않은 지연을 알리세요.",
+          "answer": "늦어질 수도 있어요.",
+          "wrong": [
+            "이미 늦었어요.",
+            "절대 안 늦어요."
+          ],
+          "refs": [
+            "daily-express-uncertainty"
+          ]
+        },
+        {
+          "id": "U28.3",
+          "model": "늦을 줄 알았는데 일찍 왔어요.",
+          "guided": "늦을 줄 알았는데 ___",
+          "target": "일찍 왔어요.",
+          "contrast": "늦을 거예요.",
+          "cue": "기대는 매진, 실제는 빈자리 · 어떤 말이 맞아요?",
+          "answer": "매진일 줄 알았는데 자리가 남았어요.",
+          "wrong": [
+            "남을 줄 알았는데 매진됐어요.",
+            "아직 좌석 상황을 몰라요."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-suit"
+          ]
+        },
+        {
+          "id": "U28.4",
+          "model": "단정 대신 확인 → 일정이 바뀐 건가요?",
+          "guided": "단정 대신 확인 → 일정이 ___",
+          "target": "바뀐 건가요?",
+          "contrast": "바뀌었습니다.",
+          "cue": "예약 화면이 비어 있어요. 확인 질문을 고르세요.",
+          "answer": "예약이 취소된 건가요?",
+          "wrong": [
+            "예약을 취소해 주세요.",
+            "취소된 게 확실해요."
+          ],
+          "refs": [
+            "daily-write-orth-v3-space-whether-1"
+          ]
+        },
+        {
+          "id": "U28.5",
+          "model": "표시되지 않음 → 확인이 필요해요.",
+          "guided": "표시되지 않음 → ___",
+          "target": "확인이 필요해요.",
+          "contrast": "사라진 게 확실해요.",
+          "cue": "어제 결제한 내역이 앱에 안 보여요. 무엇을 말할 수 있나요?",
+          "answer": "내역이 보이지 않아 확인이 필요합니다.",
+          "wrong": [
+            "결제가 취소됐습니다.",
+            "환불이 끝났습니다."
+          ],
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "U29",
+      "requires": [
+        "U25",
+        "U28"
+      ],
+      "title": {
+        "ko": "정중한 거절과 협의",
+        "en": "Decline and negotiate",
+        "ja": "断って代案を示す",
+        "mn": "Татгалзаж тохиролцох",
+        "vi": "Từ chối và thương lượng"
+      },
+      "steps": [
+        {
+          "id": "U29.1",
+          "model": "오늘 회의는 좀 어려울 것 같아요 → 완곡한 거절",
+          "guided": "오늘 회의는 좀 어려울 것 같아요 → ___",
+          "target": "완곡한 거절",
+          "contrast": "확정된 승낙",
+          "cue": "“이번 모임은 참석이 쉽지 않겠네요.”의 뜻은?",
+          "answer": "참석하기 어렵다",
+          "wrong": [
+            "참석하기로 했다",
+            "시간이 확정됐다"
+          ],
+          "refs": [
+            "daily-listen-v3-listen-rehearsal"
+          ]
+        },
+        {
+          "id": "U29.2",
+          "model": "불편을 드려 죄송합니다. 바로 교환해 드리겠습니다.",
+          "guided": "불편을 드려 죄송합니다. 바로 ___",
+          "target": "교환해 드리겠습니다.",
+          "contrast": "참으세요.",
+          "cue": "오배송을 인정하고 재발송을 약속하세요.",
+          "answer": "잘못 보내 죄송합니다. 다시 보내 드리겠습니다.",
+          "wrong": [
+            "직접 찾으세요.",
+            "환불은 어렵습니다."
+          ],
+          "refs": [
+            "daily-express-dialogue2-quote"
+          ]
+        },
+        {
+          "id": "U29.3",
+          "model": "방향에는 동의하지만 일정은 조정해야 합니다.",
+          "guided": "방향에는 동의___ 일정은 조정해야 합니다.",
+          "target": "하지만",
+          "contrast": "하지 않으니",
+          "cue": "제안 취지는 찬성, 예산은 재검토",
+          "answer": "취지는 좋지만 비용은 다시 봐야 해요.",
+          "wrong": [
+            "취지와 비용 모두 반대해요.",
+            "예산도 승인했어요."
+          ],
+          "refs": [
+            "daily-express-budget"
+          ]
+        },
+        {
+          "id": "U29.4",
+          "model": "금요일까지라면 가능합니다.",
+          "guided": "금요일까지___ 가능합니다.",
+          "target": "라면",
+          "contrast": "였어요.",
+          "cue": "수요일은 어렵고 목요일부터 가능해요. 가장 빠른 날짜는?",
+          "answer": "목요일",
+          "wrong": [
+            "수요일",
+            "금요일"
+          ],
+          "refs": [
+            "daily-write-shift"
+          ]
+        },
+        {
+          "id": "U29.5",
+          "model": "지금은 어렵습니다만 저녁에는 가능합니다.",
+          "guided": "지금은 어렵습니다만 저녁에는 ___",
+          "target": "가능합니다.",
+          "contrast": "못 합니다.",
+          "cue": "마감 협의 · 오늘 불가, 내일 오전 가능",
+          "answer": "오늘은 어렵지만 내일 오전까지는 전달할 수 있습니다.",
+          "wrong": [
+            "오늘 저녁에 드리겠습니다.",
+            "내일도 불가능합니다."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-translation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U30",
+      "requires": [
+        "U24",
+        "U27"
+      ],
+      "title": {
+        "ko": "공지와 예외 해석",
+        "en": "Read notices and exceptions",
+        "ja": "お知らせと例外を読む",
+        "mn": "Зарлал ба онцгой нөхцөл",
+        "vi": "Đọc thông báo và ngoại lệ"
+      },
+      "steps": [
+        {
+          "id": "U30.1",
+          "model": "화요일부터 금요일까지 → 금요일 포함",
+          "guided": "화요일부터 금요일까지 → 금요일 ___",
+          "target": "포함",
+          "contrast": "제외",
+          "cue": "월요일부터 수요일까지 접수합니다. 마지막 날은?",
+          "answer": "수요일",
+          "wrong": [
+            "화요일",
+            "목요일"
+          ],
+          "refs": [
+            "daily-express-cancellation"
+          ]
+        },
+        {
+          "id": "U30.2",
+          "model": "등록한 사람에 한해 입장합니다.",
+          "guided": "등록한 사람에 ___ 입장합니다.",
+          "target": "한해",
+          "contrast": "상관없이",
+          "cue": "예약자에 한해 입장 가능. 누가 들어갈 수 있나요?",
+          "answer": "예약을 마친 사람",
+          "wrong": [
+            "예약하지 않은 사람",
+            "예약을 취소한 사람"
+          ],
+          "refs": [
+            "daily-words-restrict"
+          ]
+        },
+        {
+          "id": "U30.3",
+          "model": "신청하는 데 하루가 걸려요. 신청하는데 오류가 났어요.",
+          "guided": "신청하는 ___ 하루가 걸려요. 신청하는데 오류가 났어요.",
+          "target": "데",
+          "contrast": "대",
+          "cue": "소요 시간 · 서류를 준비___ 이틀이 걸려요.",
+          "answer": "하는 데",
+          "wrong": [
+            "하는데",
+            "하는 대"
+          ],
+          "refs": []
+        },
+        {
+          "id": "U30.4",
+          "model": "이전 월요일 휴관 → 새 공지 화요일 휴관",
+          "guided": "이전 월요일 휴관 → 새 공지 ___",
+          "target": "화요일 휴관",
+          "contrast": "월요일 휴관 유지",
+          "cue": "기존 금요일 마감 · 수정 공지 “목요일로 변경”",
+          "answer": "목요일 마감",
+          "wrong": [
+            "금요일 마감",
+            "토요일 마감"
+          ],
+          "refs": [
+            "daily-listen-v3-listen-platform"
+          ]
+        },
+        {
+          "id": "U30.5",
+          "model": "마감 뒤엔 연장 대상만 가능해요.",
+          "guided": "마감 뒤엔 연장 대상___ 가능해요.",
+          "target": "만",
+          "contrast": "도 불가해요.",
+          "cue": "일반 마감 5일 · 재학생만 7일까지. 졸업생이 6일에 신청하면?",
+          "answer": "일반 기한이 지났고 연장 대상도 아니에요.",
+          "wrong": [
+            "모두 7일까지 가능해요.",
+            "재학생은 신청할 수 없어요."
+          ],
+          "refs": [
+            "daily-listen-v3-listen-refund"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U31",
+      "requires": [
+        "U28",
+        "U30"
+      ],
+      "title": {
+        "ko": "자료와 근거 판단",
+        "en": "Evaluate evidence",
+        "ja": "資料と根拠を読む",
+        "mn": "Нотолгоог үнэлэх",
+        "vi": "Đánh giá bằng chứng"
+      },
+      "steps": [
+        {
+          "id": "U31.1",
+          "model": "10명 중 5명 → 20명 중 6명 · 수는 증가, 비율은 감소",
+          "guided": "10명 중 5명 → 20명 중 6명 · 수는 증가, 비율은 ___",
+          "target": "감소",
+          "contrast": "증가",
+          "cue": "100명 중 30명 → 200명 중 40명",
+          "answer": "인원은 늘고 비율은 줄었다.",
+          "wrong": [
+            "둘 다 늘었다.",
+            "비율은 같다."
+          ],
+          "refs": [
+            "daily-write-orth-v3-rate-1",
+            "daily-express-counts"
+          ]
+        },
+        {
+          "id": "U31.2",
+          "model": "행사 후 매출 증가 → 인과관계는 미확정",
+          "guided": "행사 후 매출 증가 → 인과관계는 ___",
+          "target": "미확정",
+          "contrast": "확정",
+          "cue": "광고 뒤 매출이 늘었고 가격도 내렸어요.",
+          "answer": "광고만의 효과로 보기 어렵다.",
+          "wrong": [
+            "전부 광고 효과다.",
+            "가격 영향은 없다."
+          ],
+          "refs": [
+            "daily-words-causation",
+            "daily-express-season"
+          ]
+        },
+        {
+          "id": "U31.3",
+          "model": "독서 모임 설문 → 결과는 응답자 기준",
+          "guided": "독서 모임 설문 → 결과는 ___ 기준",
+          "target": "응답자",
+          "contrast": "전 국민",
+          "cue": "운동 동아리 응답자의 80%가 매일 운동해요. 누구의 비율인가요?",
+          "answer": "설문에 답한 동아리 회원",
+          "wrong": [
+            "모든 주민",
+            "전국 학생"
+          ],
+          "refs": [
+            "daily-listen-reply-sample",
+            "daily-words-sample"
+          ]
+        },
+        {
+          "id": "U31.4",
+          "model": "두 기사가 같은 인터뷰 인용 → 원출처 하나",
+          "guided": "두 기사가 같은 인터뷰 인용 → 원출처 ___",
+          "target": "하나",
+          "contrast": "둘",
+          "cue": "세 보도 모두 같은 설문을 인용했어요. 별개의 설문은 몇 건인가요?",
+          "answer": "한 건",
+          "wrong": [
+            "두 건",
+            "세 건"
+          ],
+          "refs": [
+            "daily-listen-bakery-rumor"
+          ]
+        },
+        {
+          "id": "U31.5",
+          "model": "회원 50명 중 응답자 20명 → 분모는 20명",
+          "guided": "회원 50명 중 응답자 20명 → 분모는 ___",
+          "target": "20명",
+          "contrast": "50명",
+          "cue": "앱 이용자 중 100명 설문, 60명 찬성. 정확한 보고는?",
+          "answer": "설문에 참여한 이용자 100명 중 60명이 찬성했다.",
+          "wrong": [
+            "모든 이용자의 60%가 찬성했다.",
+            "주민 전체의 과반이 찬성했다."
+          ],
+          "refs": [
+            "daily-write-survey"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U32",
+      "requires": [
+        "U29",
+        "U31"
+      ],
+      "title": {
+        "ko": "관점과 논지 읽기",
+        "en": "Identify the writer’s position",
+        "ja": "筆者の立場を読む",
+        "mn": "Зохиогчийн байр суурь",
+        "vi": "Xác định quan điểm tác giả"
+      },
+      "steps": [
+        {
+          "id": "U32.1",
+          "model": "남들은 빠르다지만 나는 느리다고 본다.",
+          "guided": "남들은 빠르다지만 나는 ___",
+          "target": "느리다고 본다.",
+          "contrast": "빠르다고 동의한다.",
+          "cue": "“다들 싸다고 하는데 내겐 비싸다.” 글쓴이의 입장은?",
+          "answer": "비싸다",
+          "wrong": [
+            "싸다",
+            "모르겠다"
+          ],
+          "refs": [
+            "daily-words-words2-critical"
+          ]
+        },
+        {
+          "id": "U32.2",
+          "model": "편리하기는 하지만 비용이 부담된다.",
+          "guided": "편리하기는 하지만 ___",
+          "target": "비용이 부담된다.",
+          "contrast": "비용은 전혀 없다.",
+          "cue": "“효과는 있지만 위험이 걱정된다.” 우려하는 것은?",
+          "answer": "위험",
+          "wrong": [
+            "효과 부족",
+            "시간 부족"
+          ],
+          "refs": [
+            "daily-express-hours"
+          ]
+        },
+        {
+          "id": "U32.3",
+          "model": "모두 앱으로 신청 → 모두 앱을 쓸 수 있다는 전제",
+          "guided": "모두 앱으로 신청 → 모두 앱을 ___는 전제",
+          "target": "쓸 수 있다",
+          "contrast": "쓸 수 없다",
+          "cue": "“안내를 이메일로만 보내도 된다.”에 필요한 전제는?",
+          "answer": "모두 이메일을 확인할 수 있다.",
+          "wrong": [
+            "아무도 이메일을 쓰지 않는다.",
+            "인터넷이 없다."
+          ],
+          "refs": [
+            "daily-words-assumption"
+          ]
+        },
+        {
+          "id": "U32.4",
+          "model": "모두 영업? → 휴점 한 곳이면 반례",
+          "guided": "모두 영업? → 휴점 한 곳이면 ___",
+          "target": "반례",
+          "contrast": "증명",
+          "cue": "“전 노선이 운행한다.” 한 노선은 운휴해요.",
+          "answer": "모든 노선이 운행한다는 말은 틀렸다.",
+          "wrong": [
+            "전 노선이 운행한다.",
+            "모두 운휴한다."
+          ],
+          "refs": [
+            "daily-words-rebuttal"
+          ]
+        },
+        {
+          "id": "U32.5",
+          "model": "장점 인정 + 한계 → 빠르지만 접근이 어렵다.",
+          "guided": "장점 인정 + 한계 → 빠르지만 ___",
+          "target": "접근이 어렵다.",
+          "contrast": "언제나 완벽하다.",
+          "cue": "신청 속도는 개선됐다. 인터넷이 없는 사람은 여전히 어렵다. 요지는?",
+          "answer": "빨라졌지만 온라인 전용 방식에는 한계가 있다.",
+          "wrong": [
+            "모든 문제가 해결됐다.",
+            "속도가 전혀 개선되지 않았다."
+          ],
+          "refs": [
+            "daily-write-access"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "U33",
+      "requires": [
+        "U30",
+        "U32"
+      ],
+      "title": {
+        "ko": "요약하고 조율하기",
+        "en": "Summarize and coordinate",
+        "ja": "要約して調整する",
+        "mn": "Хураангуйлж тохиролцох",
+        "vi": "Tóm tắt và phối hợp"
+      },
+      "steps": [
+        {
+          "id": "U33.1",
+          "model": "안녕하세요. 세 시, 별관입니다. 감사합니다. → 세 시, 별관",
+          "guided": "안녕하세요. 세 시, 별관입니다. 감사합니다. → ___",
+          "target": "세 시, 별관",
+          "contrast": "인사말",
+          "cue": "“여러분, 내일 강의는 오후 네 시 본관입니다. 감사합니다.” 핵심은?",
+          "answer": "내일 오후 네 시 본관",
+          "wrong": [
+            "오늘 오후 네 시 별관",
+            "내일 오후 두 시 본관"
+          ],
+          "refs": [
+            "daily-express-hall"
+          ]
+        },
+        {
+          "id": "U33.2",
+          "model": "월요일 검토 → 화요일 확정 · 최신 정보는 확정",
+          "guided": "월요일 검토 → 화요일 확정 · 최신 정보는 ___",
+          "target": "확정",
+          "contrast": "검토 중",
+          "cue": "1일 “연기 예정” · 2일 “원래 일정대로 확정”",
+          "answer": "원래 일정으로 확정",
+          "wrong": [
+            "연기로 확정",
+            "아직 논의 중"
+          ],
+          "refs": [
+            "daily-express-attribution",
+            "daily-express-forecast"
+          ]
+        },
+        {
+          "id": "U33.3",
+          "model": "친구 “내일로 미뤘어” → 공지 “내일로 연기되었습니다.”",
+          "guided": "친구 “내일로 미뤘어” → 공지 “내일로 ___”",
+          "target": "연기되었습니다.",
+          "contrast": "미뤘어.",
+          "cue": "친구 “장소가 별관으로 바뀌었어.” 공식 공지로 고치세요.",
+          "answer": "장소가 별관으로 변경되었습니다.",
+          "wrong": [
+            "장소가 별관이래.",
+            "시간이 변경되었습니다."
+          ],
+          "refs": [
+            "daily-words-confirm"
+          ]
+        },
+        {
+          "id": "U33.4",
+          "model": "관찰 → 한계 → 제안",
+          "guided": "관찰 → 한계 → ___",
+          "target": "제안",
+          "contrast": "관찰 반복",
+          "cue": "참석 증가 · 원인 미확정 · 추가 조사 순서로 요약하세요.",
+          "answer": "참석은 늘었지만 이유가 불분명하니 조사합시다.",
+          "wrong": [
+            "조사 덕분에 참석이 늘었습니다.",
+            "참석 감소로 조사를 취소합니다."
+          ],
+          "refs": [
+            "daily-write-report"
+          ]
+        },
+        {
+          "id": "U33.5",
+          "model": "확정일은 월요일, 변경 검토 중 → 변경 여부를 확인한다.",
+          "guided": "확정일은 월요일, 변경 검토 중 → ___",
+          "target": "변경 여부를 확인한다.",
+          "contrast": "변경을 확정으로 전한다.",
+          "cue": "기존 마감 금요일 · 연장 검토 중. 담당자에게 정확하게 문의하세요.",
+          "answer": "현재 마감은 금요일로 알고 있습니다. 연장이 확정됐는지 확인 부탁드립니다.",
+          "wrong": [
+            "마감 연장이 확정되었으니 다음 주에 내겠습니다.",
+            "금요일 마감은 취소됐습니다."
+          ],
+          "refs": [
+            "daily-express-funding"
+          ]
+        }
+      ]
+    }
+  ]
+}
